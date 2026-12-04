@@ -1,0 +1,312 @@
+﻿Study_ID,Experiment_ID,Sample_ID,Domain,Stimulus,N,Space,x,y,z,Contrast,DOI,Whole_brain,Include
+Atkinson_2023,Atkinson_2023,Atkinson_2023,BM,dynamic,33,MNI,54,-69,9,biological > scrambled motion,https://doi.org/10.1162/imag_a_00048,yes,yes
+Atkinson_2023,Atkinson_2023,Atkinson_2023,BM,dynamic,33,MNI,-42,-69,15,biological > scrambled motion,https://doi.org/10.1162/imag_a_00048,yes,yes
+Atkinson_2023,Atkinson_2023,Atkinson_2023,BM,dynamic,33,MNI,54,-42,9,biological > scrambled motion,https://doi.org/10.1162/imag_a_00048,yes,yes
+Atkinson_2023,Atkinson_2023,Atkinson_2023,BM,dynamic,33,MNI,-3,57,33,biological > scrambled motion,https://doi.org/10.1162/imag_a_00048,yes,yes
+Atkinson_2023,Atkinson_2023,Atkinson_2023,BM,dynamic,33,MNI,51,-63,48,biological > scrambled motion,https://doi.org/10.1162/imag_a_00048,yes,yes
+Atkinson_2023,Atkinson_2023,Atkinson_2023,BM,dynamic,33,MNI,-9,57,0,biological > scrambled motion,https://doi.org/10.1162/imag_a_00048,yes,yes
+Beauchamp_2003,Beauchamp_2003,Beauchamp_2003,BM,dynamic,9,TAL,-39,-59,15,human > tool,https://doi.org/10.1162/089892903770007380,yes,yes
+Beauchamp_2003,Beauchamp_2003,Beauchamp_2003,BM,dynamic,9,TAL,47,-56,15,human > tool,https://doi.org/10.1162/089892903770007380,yes,yes
+Beauchamp_2003,Beauchamp_2003,Beauchamp_2003,BM,dynamic,9,TAL,-36,-42,-11,human > tool,https://doi.org/10.1162/089892903770007380,yes,yes
+Beauchamp_2003,Beauchamp_2003,Beauchamp_2003,BM,dynamic,9,TAL,44,-42,-15,human > tool,https://doi.org/10.1162/089892903770007380,yes,yes
+Biehl_2017,Biehl_2017,Biehl_2017,BM,dynamic,19,MNI,-32,-96,4,biological > random motion,http://dx.doi.org/10.1016/j.neurobiolaging.2017.05.018,yes,yes
+Biehl_2017,Biehl_2017,Biehl_2017,BM,dynamic,19,MNI,-34,-84,8,biological > random motion,http://dx.doi.org/10.1016/j.neurobiolaging.2017.05.018,yes,yes
+Calvo-Merino_2004,Calvo-Merino_2004,Calvo-Merino_2004,BM,dynamic,29,MNI,-27,-6,72,biological motion > basline,https://doi.org/10.1093/cercor/bhi007,yes,yes
+Calvo-Merino_2004,Calvo-Merino_2004,Calvo-Merino_2004,BM,dynamic,29,MNI,30,-6,69,biological motion > basline,https://doi.org/10.1093/cercor/bhi007,yes,yes
+Calvo-Merino_2004,Calvo-Merino_2004,Calvo-Merino_2004,BM,dynamic,29,MNI,24,-69,63,biological motion > basline,https://doi.org/10.1093/cercor/bhi007,yes,yes
+Calvo-Merino_2004,Calvo-Merino_2004,Calvo-Merino_2004,BM,dynamic,29,MNI,-33,-45,54,biological motion > basline,https://doi.org/10.1093/cercor/bhi007,yes,yes
+Calvo-Merino_2004,Calvo-Merino_2004,Calvo-Merino_2004,BM,dynamic,29,MNI,33,-42,48,biological motion > basline,https://doi.org/10.1093/cercor/bhi007,yes,yes
+Calvo-Merino_2004,Calvo-Merino_2004,Calvo-Merino_2004,BM,dynamic,29,MNI,-54,0,45,biological motion > basline,https://doi.org/10.1093/cercor/bhi007,yes,yes
+Calvo-Merino_2004,Calvo-Merino_2004,Calvo-Merino_2004,BM,dynamic,29,MNI,-39,-66,36,biological motion > basline,https://doi.org/10.1093/cercor/bhi007,yes,yes
+Cross_2006,Cross_2006,Cross_2006,BM,dynamic,10,MNI,0,-6,57,dance movements>baseline,https://doi.org/10.1016/j.neuroimage.2006.01.033,yes,yes
+Cross_2006,Cross_2006,Cross_2006,BM,dynamic,10,MNI,-3,6,54,dance movements>baseline,https://doi.org/10.1016/j.neuroimage.2006.01.033,yes,yes
+Cross_2006,Cross_2006,Cross_2006,BM,dynamic,10,MNI,-9,12,42,dance movements>baseline,https://doi.org/10.1016/j.neuroimage.2006.01.033,yes,yes
+Cross_2006,Cross_2006,Cross_2006,BM,dynamic,10,MNI,-36,0,45,dance movements>baseline,https://doi.org/10.1016/j.neuroimage.2006.01.033,yes,yes
+Cross_2006,Cross_2006,Cross_2006,BM,dynamic,10,MNI,-48,12,21,dance movements>baseline,https://doi.org/10.1016/j.neuroimage.2006.01.033,yes,yes
+Cross_2006,Cross_2006,Cross_2006,BM,dynamic,10,MNI,-54,6,33,dance movements>baseline,https://doi.org/10.1016/j.neuroimage.2006.01.033,yes,yes
+Cross_2006,Cross_2006,Cross_2006,BM,dynamic,10,MNI,27,-69,54,dance movements>baseline,https://doi.org/10.1016/j.neuroimage.2006.01.033,yes,yes
+Cross_2006,Cross_2006,Cross_2006,BM,dynamic,10,MNI,-33,-48,66,dance movements>baseline,https://doi.org/10.1016/j.neuroimage.2006.01.033,yes,yes
+Cross_2006,Cross_2006,Cross_2006,BM,dynamic,10,MNI,45,-48,18,dance movements>baseline,https://doi.org/10.1016/j.neuroimage.2006.01.033,yes,yes
+Cross_2006,Cross_2006,Cross_2006,BM,dynamic,10,MNI,66,-15,30,dance movements>baseline,https://doi.org/10.1016/j.neuroimage.2006.01.033,yes,yes
+Cross_2006,Cross_2006,Cross_2006,BM,dynamic,10,MNI,63,-18,39,dance movements>baseline,https://doi.org/10.1016/j.neuroimage.2006.01.033,yes,yes
+Gre`zes_2001,Gre`zes_2001_exp1,Gre`zes_2001,BM,dynamic,10,MNI,-38,-62,2,point-light walker>random dots,10.1006/nimg.2000.0740,yes,yes
+Gre`zes_2001,Gre`zes_2001_exp1,Gre`zes_2001,BM,dynamic,10,MNI,-34,-74,10,point-light walker>random dots,10.1006/nimg.2000.0740,yes,yes
+Gre`zes_2001,Gre`zes_2001_exp1,Gre`zes_2001,BM,dynamic,10,MNI,48,-68,-4,point-light walker>random dots,10.1006/nimg.2000.0740,yes,yes
+Gre`zes_2001,Gre`zes_2001_exp2,Gre`zes_2001,BM,dynamic,10,MNI,-38,-62,4,point-light walker>random dot cube,10.1006/nimg.2000.0740,yes,yes
+Gre`zes_2001,Gre`zes_2001_exp2,Gre`zes_2001,BM,dynamic,10,MNI,-34,-74,10,point-light walker>random dot cube,10.1006/nimg.2000.0740,yes,yes
+Gre`zes_2001,Gre`zes_2001_exp2,Gre`zes_2001,BM,dynamic,10,MNI,52,-62,6,point-light walker>random dot cube,10.1006/nimg.2000.0740,yes,yes
+Gre`zes_2001,Gre`zes_2001_exp3,Gre`zes_2001,BM,dynamic,10,MNI,-28,50,-26,point-light walker>inverted point-light walker,10.1006/nimg.2000.0740,yes,yes
+Gre`zes_2001,Gre`zes_2001_exp3,Gre`zes_2001,BM,dynamic,10,MNI,-6,42,40,point-light walker>inverted point-light walker,10.1006/nimg.2000.0740,yes,yes
+Gre`zes_2001,Gre`zes_2001_exp3,Gre`zes_2001,BM,dynamic,10,MNI,4,-20,38,point-light walker>inverted point-light walker,10.1006/nimg.2000.0740,yes,yes
+Grèzes_2007,Grèzes_2007,Grèzes_2007,BM,dynamic,16,MNI,4,54,28,biological  > scrambled motion,10.1016/j.neuroimage.2006.11.030,yes,yes
+Grèzes_2007,Grèzes_2007,Grèzes_2007,BM,dynamic,16,MNI,-2,44,-14,biological  > scrambled motion,10.1016/j.neuroimage.2006.11.030,yes,yes
+Grèzes_2007,Grèzes_2007,Grèzes_2007,BM,dynamic,16,MNI,36,32,-20,biological  > scrambled motion,10.1016/j.neuroimage.2006.11.030,yes,yes
+Grèzes_2007,Grèzes_2007,Grèzes_2007,BM,dynamic,16,MNI,-46,34,-14,biological  > scrambled motion,10.1016/j.neuroimage.2006.11.030,yes,yes
+Grèzes_2007,Grèzes_2007,Grèzes_2007,BM,dynamic,16,MNI,60,-46,16,biological  > scrambled motion,10.1016/j.neuroimage.2006.11.030,yes,yes
+Grèzes_2007,Grèzes_2007,Grèzes_2007,BM,dynamic,16,MNI,-54,-50,16,biological  > scrambled motion,10.1016/j.neuroimage.2006.11.030,yes,yes
+Grèzes_2007,Grèzes_2007,Grèzes_2007,BM,dynamic,16,MNI,13,-30,0,biological  > scrambled motion,10.1016/j.neuroimage.2006.11.030,yes,yes
+Grèzes_2007,Grèzes_2007,Grèzes_2007,BM,dynamic,16,MNI,24,-24,-14,biological  > scrambled motion,10.1016/j.neuroimage.2006.11.030,yes,yes
+Grèzes_2007,Grèzes_2007,Grèzes_2007,BM,dynamic,16,MNI,-22,-4,-32,biological  > scrambled motion,10.1016/j.neuroimage.2006.11.030,yes,yes
+Grèzes_2007,Grèzes_2007,Grèzes_2007,BM,dynamic,16,MNI,54,14,-26,biological  > scrambled motion,10.1016/j.neuroimage.2006.11.030,yes,yes
+Grèzes_2007,Grèzes_2007,Grèzes_2007,BM,dynamic,16,MNI,-32,12,-30,biological  > scrambled motion,10.1016/j.neuroimage.2006.11.030,yes,yes
+Grèzes_2007,Grèzes_2007,Grèzes_2007,BM,dynamic,16,MNI,26,10,-28,biological  > scrambled motion,10.1016/j.neuroimage.2006.11.030,yes,yes
+Grèzes_2007,Grèzes_2007,Grèzes_2007,BM,dynamic,16,MNI,28,0,-28,biological  > scrambled motion,10.1016/j.neuroimage.2006.11.030,yes,yes
+Grèzes_2007,Grèzes_2007,Grèzes_2007,BM,dynamic,16,MNI,44,-52,-22,biological  > scrambled motion,10.1016/j.neuroimage.2006.11.030,yes,yes
+Grèzes_2007,Grèzes_2007,Grèzes_2007,BM,dynamic,16,MNI,-40,-56,-18,biological  > scrambled motion,10.1016/j.neuroimage.2006.11.030,yes,yes
+Grèzes_2007,Grèzes_2007,Grèzes_2007,BM,dynamic,16,MNI,52,-72,6,biological  > scrambled motion,10.1016/j.neuroimage.2006.11.030,yes,yes
+Grèzes_2007,Grèzes_2007,Grèzes_2007,BM,dynamic,16,MNI,-44,-82,4,biological  > scrambled motion,10.1016/j.neuroimage.2006.11.030,yes,yes
+Jastorff_2009,Jastorff_2009,Jastorff_2009,BM,dynamic,20,MNI,36,-90,-6,biological > scrambled motion,10.1523/JNEUROSCI.4870-08.2009,yes,yes
+Jastorff_2009,Jastorff_2009,Jastorff_2009,BM,dynamic,20,MNI,-42,-94,-8,biological > scrambled motion,10.1523/JNEUROSCI.4870-08.2009,yes,yes
+Jastorff_2009,Jastorff_2009,Jastorff_2009,BM,dynamic,20,MNI,44,-68,-22,biological > scrambled motion,10.1523/JNEUROSCI.4870-08.2009,yes,yes
+Jastorff_2009,Jastorff_2009,Jastorff_2009,BM,dynamic,20,MNI,-46,-68,-12,biological > scrambled motion,10.1523/JNEUROSCI.4870-08.2009,yes,yes
+Jastorff_2009,Jastorff_2009,Jastorff_2009,BM,dynamic,20,MNI,38,-50,-26,biological > scrambled motion,10.1523/JNEUROSCI.4870-08.2009,yes,yes
+Jastorff_2009,Jastorff_2009,Jastorff_2009,BM,dynamic,20,MNI,-42,-56,-26,biological > scrambled motion,10.1523/JNEUROSCI.4870-08.2009,yes,yes
+Jastorff_2016,Jastorff_2016_exp1,Jastorff_2016,BM,dynamic,21,MNI,-42,-42,-20,biological > rotating body,10.1002/hbm.23020,yes,yes
+Jastorff_2016,Jastorff_2016_exp1,Jastorff_2016,BM,dynamic,21,MNI,-48,-56,6,biological > rotating body,10.1002/hbm.23020,yes,yes
+Jastorff_2016,Jastorff_2016_exp1,Jastorff_2016,BM,dynamic,21,MNI,-52,-40,12,biological > rotating body,10.1002/hbm.23020,yes,yes
+Jastorff_2016,Jastorff_2016_exp1,Jastorff_2016,BM,dynamic,21,MNI,-60,-38,24,biological > rotating body,10.1002/hbm.23020,yes,yes
+Jastorff_2016,Jastorff_2016_exp1,Jastorff_2016,BM,dynamic,21,MNI,-40,-8,50,biological > rotating body,10.1002/hbm.23020,yes,yes
+Jastorff_2016,Jastorff_2016_exp1,Jastorff_2016,BM,dynamic,21,MNI,-10,-4,70,biological > rotating body,10.1002/hbm.23020,yes,yes
+Jastorff_2016,Jastorff_2016_exp1,Jastorff_2016,BM,dynamic,21,MNI,-8,-26,46,biological > rotating body,10.1002/hbm.23020,yes,yes
+Jastorff_2016,Jastorff_2016_exp1,Jastorff_2016,BM,dynamic,21,MNI,46,-62,8,biological > rotating body,10.1002/hbm.23020,yes,yes
+Jastorff_2016,Jastorff_2016_exp1,Jastorff_2016,BM,dynamic,21,MNI,50,-42,20,biological > rotating body,10.1002/hbm.23020,yes,yes
+Jastorff_2016,Jastorff_2016_exp1,Jastorff_2016,BM,dynamic,21,MNI,62,-36,24,biological > rotating body,10.1002/hbm.23020,yes,yes
+Jastorff_2016,Jastorff_2016_exp2,Jastorff_2016,BM,dynamic,21,MNI,-40,-52,-22,biological > scrambled motion,10.1002/hbm.23020,yes,yes
+Jastorff_2016,Jastorff_2016_exp2,Jastorff_2016,BM,dynamic,21,MNI,-48,-80,-4,biological > scrambled motion,10.1002/hbm.23020,yes,yes
+Jastorff_2016,Jastorff_2016_exp2,Jastorff_2016,BM,dynamic,21,MNI,-46,-62,4,biological > scrambled motion,10.1002/hbm.23020,yes,yes
+Jastorff_2016,Jastorff_2016_exp2,Jastorff_2016,BM,dynamic,21,MNI,-62,-32,26,biological > scrambled motion,10.1002/hbm.23020,yes,yes
+Jastorff_2016,Jastorff_2016_exp2,Jastorff_2016,BM,dynamic,21,MNI,-24,-4,48,biological > scrambled motion,10.1002/hbm.23020,yes,yes
+Jastorff_2016,Jastorff_2016_exp2,Jastorff_2016,BM,dynamic,21,MNI,40,-54,-20,biological > scrambled motion,10.1002/hbm.23020,yes,yes
+Jastorff_2016,Jastorff_2016_exp2,Jastorff_2016,BM,dynamic,21,MNI,42,-82,-6,biological > scrambled motion,10.1002/hbm.23020,yes,yes
+Jastorff_2016,Jastorff_2016_exp2,Jastorff_2016,BM,dynamic,21,MNI,50,-60,4,biological > scrambled motion,10.1002/hbm.23020,yes,yes
+Jastorff_2016,Jastorff_2016_exp2,Jastorff_2016,BM,dynamic,21,MNI,52,-40,22,biological > scrambled motion,10.1002/hbm.23020,yes,yes
+Jastorff_2016,Jastorff_2016_exp2,Jastorff_2016,BM,dynamic,21,MNI,60,-40,24,biological > scrambled motion,10.1002/hbm.23020,yes,yes
+Jastorff_2016,Jastorff_2016_exp2,Jastorff_2016,BM,dynamic,21,MNI,44,2,58,biological > scrambled motion,10.1002/hbm.23020,yes,yes
+Michels_2005,Michels_2005_exp1,Michels_2005,BM,dynamic,4,TAL,40,-69,4,"classic point-light walker, sequential position walker, classic static walker and sequential static walker > baseline",https://doi.org/10.1097/00001756-200507130-00002,yes,yes
+Michels_2005,Michels_2005_exp1,Michels_2005,BM,dynamic,4,TAL,42,-62,2,"classic point-light walker, sequential position walker, classic static walker and sequential static walker > baseline",https://doi.org/10.1097/00001756-200507130-00002,yes,yes
+Michels_2005,Michels_2005_exp1,Michels_2005,BM,dynamic,4,TAL,29,-86,1,"classic point-light walker, sequential position walker, classic static walker and sequential static walker > baseline",https://doi.org/10.1097/00001756-200507130-00002,yes,yes
+Michels_2005,Michels_2005_exp1,Michels_2005,BM,dynamic,4,TAL,40,-41,-14,"classic point-light walker, sequential position walker, classic static walker and sequential static walker > baseline",https://doi.org/10.1097/00001756-200507130-00002,yes,yes
+Michels_2005,Michels_2005_exp1,Michels_2005,BM,dynamic,4,TAL,52,-43,12,"classic point-light walker, sequential position walker, classic static walker and sequential static walker > baseline",https://doi.org/10.1097/00001756-200507130-00002,yes,yes
+Michels_2005,Michels_2005_exp1,Michels_2005,BM,dynamic,4,TAL,32,-68,-19,"classic point-light walker, sequential position walker, classic static walker and sequential static walker > baseline",https://doi.org/10.1097/00001756-200507130-00002,yes,yes
+Michels_2005,Michels_2005_exp1,Michels_2005,BM,dynamic,4,TAL,42,32,12,"classic point-light walker, sequential position walker, classic static walker and sequential static walker > baseline",https://doi.org/10.1097/00001756-200507130-00002,yes,yes
+Michels_2005,Michels_2005_exp1,Michels_2005,BM,dynamic,4,TAL,32,5,52,"classic point-light walker, sequential position walker, classic static walker and sequential static walker > baseline",https://doi.org/10.1097/00001756-200507130-00002,yes,yes
+Michels_2005,Michels_2005_exp1,Michels_2005,BM,dynamic,4,TAL,16,-84,0,"classic point-light walker, sequential position walker, classic static walker and sequential static walker > baseline",https://doi.org/10.1097/00001756-200507130-00002,yes,yes
+Michels_2005,Michels_2005_exp1,Michels_2005,BM,dynamic,4,TAL,-41,-68,3,"classic point-light walker, sequential position walker, classic static walker and sequential static walker > baseline",https://doi.org/10.1097/00001756-200507130-00002,yes,yes
+Michels_2005,Michels_2005_exp1,Michels_2005,BM,dynamic,4,TAL,-42,-64,1,"classic point-light walker, sequential position walker, classic static walker and sequential static walker > baseline",https://doi.org/10.1097/00001756-200507130-00002,yes,yes
+Michels_2005,Michels_2005_exp1,Michels_2005,BM,dynamic,4,TAL,-27,-84,2,"classic point-light walker, sequential position walker, classic static walker and sequential static walker > baseline",https://doi.org/10.1097/00001756-200507130-00002,yes,yes
+Michels_2005,Michels_2005_exp1,Michels_2005,BM,dynamic,4,TAL,-34,-40,-14,"classic point-light walker, sequential position walker, classic static walker and sequential static walker > baseline",https://doi.org/10.1097/00001756-200507130-00002,yes,yes
+Michels_2005,Michels_2005_exp1,Michels_2005,BM,dynamic,4,TAL,-44,-50,11,"classic point-light walker, sequential position walker, classic static walker and sequential static walker > baseline",https://doi.org/10.1097/00001756-200507130-00002,yes,yes
+Michels_2005,Michels_2005_exp1,Michels_2005,BM,dynamic,4,TAL,-31,-72,-18,"classic point-light walker, sequential position walker, classic static walker and sequential static walker > baseline",https://doi.org/10.1097/00001756-200507130-00002,yes,yes
+Michels_2005,Michels_2005_exp1,Michels_2005,BM,dynamic,4,TAL,-41,24,10,"classic point-light walker, sequential position walker, classic static walker and sequential static walker > baseline",https://doi.org/10.1097/00001756-200507130-00002,yes,yes
+Michels_2005,Michels_2005_exp1,Michels_2005,BM,dynamic,4,TAL,-36,3,55,"classic point-light walker, sequential position walker, classic static walker and sequential static walker > baseline",https://doi.org/10.1097/00001756-200507130-00002,yes,yes
+Michels_2005,Michels_2005_exp1,Michels_2005,BM,dynamic,4,TAL,-12,-86,0,"classic point-light walker, sequential position walker, classic static walker and sequential static walker > baseline",https://doi.org/10.1097/00001756-200507130-00002,yes,yes
+Peelen_2006,Peelen_2006_exp1,Peelen_2006,BM,dynamic,18,TAL,44,-69,-7,biological > scrambled motion,10.1016/j.neuron.2006.02.004,yes,yes
+Peelen_2006,Peelen_2006_exp1,Peelen_2006,BM,dynamic,18,TAL,52,-51,3,biological > scrambled motion,10.1016/j.neuron.2006.02.004,yes,yes
+Peelen_2006,Peelen_2006_exp1,Peelen_2006,BM,dynamic,18,TAL,57,-41,21,biological > scrambled motion,10.1016/j.neuron.2006.02.004,yes,yes
+Peelen_2006,Peelen_2006_exp1,Peelen_2006,BM,dynamic,18,TAL,36,-39,-19,biological > scrambled motion,10.1016/j.neuron.2006.02.004,yes,yes
+Peelen_2006,Peelen_2006_exp1,Peelen_2006,BM,dynamic,18,TAL,34,-68,-18,biological > scrambled motion,10.1016/j.neuron.2006.02.004,yes,yes
+Peelen_2006,Peelen_2006_exp1,Peelen_2006,BM,dynamic,18,TAL,14,-96,-4,biological > scrambled motion,10.1016/j.neuron.2006.02.004,yes,yes
+Peelen_2006,Peelen_2006_exp1,Peelen_2006,BM,dynamic,18,TAL,-42,-70,-4,biological > scrambled motion,10.1016/j.neuron.2006.02.004,yes,yes
+Peelen_2006,Peelen_2006_exp1,Peelen_2006,BM,dynamic,18,TAL,-56,-39,25,biological > scrambled motion,10.1016/j.neuron.2006.02.004,yes,yes
+Peuskens_2005,Peuskens_2005_exp1,Peuskens_2005,BM,dynamic,6,MNI,54,-69,6,biological > scrambled motion,https://doi.org/10.1111/j.1460-9568.2005.04106.x,yes,yes
+Peuskens_2005,Peuskens_2005_exp1,Peuskens_2005,BM,dynamic,6,MNI,-48,-69,3,biological > scrambled motion,https://doi.org/10.1111/j.1460-9568.2005.04106.x,yes,yes
+Peuskens_2005,Peuskens_2005_exp1,Peuskens_2005,BM,dynamic,6,MNI,45,-60,-18,biological > scrambled motion,https://doi.org/10.1111/j.1460-9568.2005.04106.x,yes,yes
+Peuskens_2005,Peuskens_2005_exp1,Peuskens_2005,BM,dynamic,6,MNI,-39,-69,-21,biological > scrambled motion,https://doi.org/10.1111/j.1460-9568.2005.04106.x,yes,yes
+Peuskens_2005,Peuskens_2005_exp1,Peuskens_2005,BM,dynamic,6,MNI,57,-48,12,biological > scrambled motion,https://doi.org/10.1111/j.1460-9568.2005.04106.x,yes,yes
+Pichon_2008,Pichon_2008,Pichon_2008,BM,dynamic,16,MNI,56,30,-8,biological  > scrambled motion,10.1080/17470910701394368,yes,yes
+Pichon_2008,Pichon_2008,Pichon_2008,BM,dynamic,16,MNI,-34,2,-24,biological  > scrambled motion,10.1080/17470910701394368,yes,yes
+Pichon_2008,Pichon_2008,Pichon_2008,BM,dynamic,16,MNI,20,-2,-14,biological  > scrambled motion,10.1080/17470910701394368,yes,yes
+Pichon_2008,Pichon_2008,Pichon_2008,BM,dynamic,16,MNI,24,-24,-6,biological  > scrambled motion,10.1080/17470910701394368,yes,yes
+Pichon_2008,Pichon_2008,Pichon_2008,BM,dynamic,16,MNI,12,-32,-4,biological  > scrambled motion,10.1080/17470910701394368,yes,yes
+Pichon_2008,Pichon_2008,Pichon_2008,BM,dynamic,16,MNI,42,-52,-20,biological  > scrambled motion,10.1080/17470910701394368,yes,yes
+Pichon_2008,Pichon_2008,Pichon_2008,BM,dynamic,16,MNI,-40,-42,-22,biological  > scrambled motion,10.1080/17470910701394368,yes,yes
+Pichon_2008,Pichon_2008,Pichon_2008,BM,dynamic,16,MNI,50,-76,0,biological  > scrambled motion,10.1080/17470910701394368,yes,yes
+Pichon_2008,Pichon_2008,Pichon_2008,BM,dynamic,16,MNI,44,-86,0,biological  > scrambled motion,10.1080/17470910701394368,yes,yes
+Pichon_2008,Pichon_2008,Pichon_2008,BM,dynamic,16,MNI,-44,-86,0,biological  > scrambled motion,10.1080/17470910701394368,yes,yes
+Pichon_2008,Pichon_2008,Pichon_2008,BM,dynamic,16,MNI,26,-100,-4,biological  > scrambled motion,10.1080/17470910701394368,yes,yes
+Pichon_2008,Pichon_2008,Pichon_2008,BM,dynamic,16,MNI,-26,-100,-4,biological  > scrambled motion,10.1080/17470910701394368,yes,yes
+Puglia_2017,Puglia_2017,Puglia_2017,BM,dynamic,51,MNI,-40,-48,-20,biological > scrambled motion,10.3389/fnins.2017.00404,yes,yes
+Puglia_2017,Puglia_2017,Puglia_2017,BM,dynamic,51,MNI,42,-48,-22,biological > scrambled motion,10.3389/fnins.2017.00404,yes,yes
+Puglia_2017,Puglia_2017,Puglia_2017,BM,dynamic,51,MNI,52,2,46,biological > scrambled motion,10.3389/fnins.2017.00404,yes,yes
+Puglia_2017,Puglia_2017,Puglia_2017,BM,dynamic,51,MNI,-28,-100,-8,biological > scrambled motion,10.3389/fnins.2017.00404,yes,yes
+Puglia_2017,Puglia_2017,Puglia_2017,BM,dynamic,51,MNI,-6,-8,62,biological > scrambled motion,10.3389/fnins.2017.00404,yes,yes
+Puglia_2017,Puglia_2017,Puglia_2017,BM,dynamic,51,MNI,0,-90,22,biological > scrambled motion,10.3389/fnins.2017.00404,yes,yes
+Puglia_2017,Puglia_2017,Puglia_2017,BM,dynamic,51,MNI,-24,-2,-20,biological > scrambled motion,10.3389/fnins.2017.00404,yes,yes
+Puglia_2017,Puglia_2017,Puglia_2017,BM,dynamic,51,MNI,54,34,2,biological > scrambled motion,10.3389/fnins.2017.00404,yes,yes
+Puglia_2017,Puglia_2017,Puglia_2017,BM,dynamic,51,MNI,22,6,2,biological > scrambled motion,10.3389/fnins.2017.00404,yes,yes
+Puglia_2017,Puglia_2017,Puglia_2017,BM,dynamic,51,MNI,36,12,22,biological > scrambled motion,10.3389/fnins.2017.00404,yes,yes
+Ross_2014,Ross_2014,Ross_2014_2019_pending,BM,dynamic,26,MNI,45,-46,-17,moving bodies > moving objects,10.3389/fnhum.2014.00941,yes,yes
+Ross_2014,Ross_2014,Ross_2014_2019_pending,BM,dynamic,26,MNI,-42,-40,-20,moving bodies > moving objects,10.3389/fnhum.2014.00941,yes,yes
+Ross_2014,Ross_2014,Ross_2014_2019_pending,BM,dynamic,26,MNI,45,-76,-8,moving bodies > moving objects,10.3389/fnhum.2014.00941,yes,yes
+Ross_2014,Ross_2014,Ross_2014_2019_pending,BM,dynamic,26,MNI,-45,-76,7,moving bodies > moving objects,10.3389/fnhum.2014.00941,yes,yes
+Ross_2014,Ross_2014,Ross_2014_2019_pending,BM,dynamic,26,MNI,57,-43,10,moving bodies > moving objects,10.3389/fnhum.2014.00941,yes,yes
+Ross_2014,Ross_2014,Ross_2014_2019_pending,BM,dynamic,26,MNI,-63,-49,19,moving bodies > moving objects,10.3389/fnhum.2014.00941,yes,yes
+Ross_2014,Ross_2014,Ross_2014_2019_pending,BM,dynamic,26,MNI,30,-49,67,moving bodies > moving objects,10.3389/fnhum.2014.00941,yes,yes
+Ross_2014,Ross_2014,Ross_2014_2019_pending,BM,dynamic,26,MNI,45,17,28,moving bodies > moving objects,10.3389/fnhum.2014.00941,yes,yes
+Ross_2014,Ross_2014,Ross_2014_2019_pending,BM,dynamic,26,MNI,48,5,46,moving bodies > moving objects,10.3389/fnhum.2014.00941,yes,yes
+Ross_2014,Ross_2014,Ross_2014_2019_pending,BM,dynamic,26,MNI,18,-7,-14,moving bodies > moving objects,10.3389/fnhum.2014.00941,yes,yes
+Ross_2014,Ross_2014,Ross_2014_2019_pending,BM,dynamic,26,MNI,-18,-7,-14,moving bodies > moving objects,10.3389/fnhum.2014.00941,yes,yes
+Ross_2019,Ross_2019,Ross_2014_2019_pending,BM,dynamic,26,MNI,51,-73,4,moving bodies > moving objects,https://doi.org/10.1016/j.dcn.2019.100660,yes,yes
+Ross_2019,Ross_2019,Ross_2014_2019_pending,BM,dynamic,26,MNI,-48,-76,7,moving bodies > moving objects,https://doi.org/10.1016/j.dcn.2019.100660,yes,yes
+Ross_2019,Ross_2019,Ross_2014_2019_pending,BM,dynamic,26,MNI,42,-46,-17,moving bodies > moving objects,https://doi.org/10.1016/j.dcn.2019.100660,yes,yes
+Ross_2019,Ross_2019,Ross_2014_2019_pending,BM,dynamic,26,MNI,51,-40,7,moving bodies > moving objects,https://doi.org/10.1016/j.dcn.2019.100660,yes,yes
+Ross_2019,Ross_2019,Ross_2014_2019_pending,BM,dynamic,26,MNI,-63,-49,19,moving bodies > moving objects,https://doi.org/10.1016/j.dcn.2019.100660,yes,yes
+Ross_2019,Ross_2019,Ross_2014_2019_pending,BM,dynamic,26,MNI,54,20,22,moving bodies > moving objects,https://doi.org/10.1016/j.dcn.2019.100660,yes,yes
+Ross_2019,Ross_2019,Ross_2014_2019_pending,BM,dynamic,26,MNI,18,-7,-14,moving bodies > moving objects,https://doi.org/10.1016/j.dcn.2019.100660,yes,yes
+Ross_2019,Ross_2019,Ross_2014_2019_pending,BM,dynamic,26,MNI,-18,-10,-14,moving bodies > moving objects,https://doi.org/10.1016/j.dcn.2019.100660,yes,yes
+Ross_2019,Ross_2019,Ross_2014_2019_pending,BM,dynamic,26,MNI,3,-55,34,moving bodies > moving objects,https://doi.org/10.1016/j.dcn.2019.100660,yes,yes
+Ross_2019,Ross_2019,Ross_2014_2019_pending,BM,dynamic,26,MNI,48,5,46,moving bodies > moving objects,https://doi.org/10.1016/j.dcn.2019.100660,yes,yes
+Santi_2003,Santi_2003,Santi_2003,BM,dynamic,10,TAL,37,-81,0,biological > scrambled  motion,10.1162/089892903322370726,yes,yes
+Santi_2003,Santi_2003,Santi_2003,BM,dynamic,10,TAL,-9,-57,14,biological > scrambled  motion,10.1162/089892903322370726,yes,yes
+Santi_2003,Santi_2003,Santi_2003,BM,dynamic,10,TAL,6,-66,11,biological > scrambled  motion,10.1162/089892903322370726,yes,yes
+Santi_2003,Santi_2003,Santi_2003,BM,dynamic,10,TAL,-32,-54,-13,biological > scrambled  motion,10.1162/089892903322370726,yes,yes
+Santi_2003,Santi_2003,Santi_2003,BM,dynamic,10,TAL,-37,-45,-20,biological > scrambled  motion,10.1162/089892903322370726,yes,yes
+Santi_2003,Santi_2003,Santi_2003,BM,dynamic,10,TAL,40,-54,-13,biological > scrambled  motion,10.1162/089892903322370726,yes,yes
+Santi_2003,Santi_2003,Santi_2003,BM,dynamic,10,TAL,36,-6,-27,biological > scrambled  motion,10.1162/089892903322370726,yes,yes
+Santi_2003,Santi_2003,Santi_2003,BM,dynamic,10,TAL,63,-44,2,biological > scrambled  motion,10.1162/089892903322370726,yes,yes
+Santi_2003,Santi_2003,Santi_2003,BM,dynamic,10,TAL,39,25,-1,biological > scrambled  motion,10.1162/089892903322370726,yes,yes
+Santi_2003,Santi_2003,Santi_2003,BM,dynamic,10,TAL,2,62,4,biological > scrambled  motion,10.1162/089892903322370726,yes,yes
+Santi_2003,Santi_2003,Santi_2003,BM,dynamic,10,TAL,-22,56,-2,biological > scrambled  motion,10.1162/089892903322370726,yes,yes
+Santi_2003,Santi_2003,Santi_2003,BM,dynamic,10,TAL,-24,63,4,biological > scrambled  motion,10.1162/089892903322370726,yes,yes
+Santi_2003,Santi_2003,Santi_2003,BM,dynamic,10,TAL,-3,59,-5,biological > scrambled  motion,10.1162/089892903322370726,yes,yes
+Santi_2003,Santi_2003,Santi_2003,BM,dynamic,10,TAL,21,63,-1,biological > scrambled  motion,10.1162/089892903322370726,yes,yes
+Servos_2002,Servos_2002,Servos_2002,BM,dynamic,10,TAL,5,-68,8,biological > scrambled  motion,10.1093/cercor/12.7.772,yes,yes
+Servos_2002,Servos_2002,Servos_2002,BM,dynamic,10,TAL,0,-80,8,biological > scrambled  motion,10.1093/cercor/12.7.772,yes,yes
+Saygin_2004,Saygin_2004,Saygin_2004,BM,dynamic,12,TAL,-41,14,18,biological > scrambled motion,10.1523/JNEUROSCI.0504-04.2004,yes,yes
+Saygin_2004,Saygin_2004,Saygin_2004,BM,dynamic,12,TAL,-37,5,25,biological > scrambled motion,10.1523/JNEUROSCI.0504-04.2004,yes,yes
+Saygin_2004,Saygin_2004,Saygin_2004,BM,dynamic,12,TAL,34,7,27,biological > scrambled motion,10.1523/JNEUROSCI.0504-04.2004,yes,yes
+Sokolov_2018,Sokolov_2018,Sokolov_2018,BM,dynamic,15,MNI,46,-68,0,biological > scrambled  motion,10.1073/pnas.1812859115,yes,yes
+Sokolov_2018,Sokolov_2018,Sokolov_2018,BM,dynamic,15,MNI,-48,-70,-2,biological > scrambled  motion,10.1073/pnas.1812859115,yes,yes
+Sokolov_2018,Sokolov_2018,Sokolov_2018,BM,dynamic,15,MNI,50,-40,10,biological > scrambled  motion,10.1073/pnas.1812859115,yes,yes
+Sokolov_2018,Sokolov_2018,Sokolov_2018,BM,dynamic,15,MNI,42,-56,-14,biological > scrambled  motion,10.1073/pnas.1812859115,yes,yes
+Sokolov_2018,Sokolov_2018,Sokolov_2018,BM,dynamic,15,MNI,36,24,2,biological > scrambled  motion,10.1073/pnas.1812859115,yes,yes
+Sokolov_2018,Sokolov_2018,Sokolov_2018,BM,dynamic,15,MNI,46,10,32,biological > scrambled  motion,10.1073/pnas.1812859115,yes,yes
+Sokolov_2018,Sokolov_2018,Sokolov_2018,BM,dynamic,15,MNI,-36,-54,-28,biological > scrambled  motion,10.1073/pnas.1812859115,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,42,-68,6,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,-46,-68,6,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,40,-66,6,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,-44,-68,6,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,6,-94,12,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,-22,-84,24,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,-20,-84,18,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,20,-84,18,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,22,-78,26,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,24,-78,26,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,20,-74,28,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,14,-92,0,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,-22,-74,-10,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,20,-70,-4,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,-20,-74,-6,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,22,-64,-8,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,-26,-74,-14,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,44,-62,-12,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,-28,-14,-22,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,-32,-86,2,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,28,-84,0,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,-46,-14,-6,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,42,-56,14,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,-60,-12,-12,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,44,-68,10,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,-46,-74,10,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,46,-66,10,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,-60,-12,-12,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,44,-68,10,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,-46,-74,10,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,22,-78,30,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,-22,-78,30,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,24,-78,30,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,-24,-78,30,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,-38,-66,-16,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Vaina_2001,Vaina_2001,Vaina_2001,BM,dynamic,5,TAL,-6,-78,-20,biological motion > baseline,https://doi.org/10.1073/pnas.191374198,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,30,-6,57,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,48,30,15,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,-39,39,33,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,-36,-54,63,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,60,-30,33,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,33,-42,45,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,-45,-57,-30,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,-33,-75,27,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,-24,-63,-54,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,12,-60,-42,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,-21,0,9,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,21,21,-3,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,60,12,36,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,42,24,-3,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,-42,-3,60,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,-54,12,24,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,24,-57,60,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,-57,-33,27,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,42,-48,-30,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,-39,-87,-3,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,BM,dynamic,10,MNI,-21,-39,-45,biological motion > baseline,https://doi.org/10.1016/j.neuroimage.2005.02.015,yes,yes
+Bracci_2010,Bracci_2010_exp1,Bracci_2010,BM,static,15,TAL,-46,-67,1,whole bodies + body parts > chairs,10.1152/jn.00215.2010,yes,yes
+Bracci_2010,Bracci_2010_exp1,Bracci_2010,BM,static,15,TAL,-39,-41,-19,whole bodies + body parts > chairs,10.1152/jn.00215.2010,yes,yes
+Bracci_2010,Bracci_2010_exp1,Bracci_2010,BM,static,15,TAL,49,-60,2,whole bodies + body parts > chairs,10.1152/jn.00215.2010,yes,yes
+Bracci_2010,Bracci_2010_exp1,Bracci_2010,BM,static,15,TAL,42,-46,-19,whole bodies + body parts > chairs,10.1152/jn.00215.2010,yes,yes
+Bracci_2010,Bracci_2010_exp2,Bracci_2010,BM,static,15,TAL,-47,-72,3,whole bodies + body parts > hands + chairs,10.1152/jn.00215.2010,yes,yes
+Bracci_2010,Bracci_2010_exp2,Bracci_2010,BM,static,15,TAL,-36,-38,-22,whole bodies + body parts > hands + chairs,10.1152/jn.00215.2010,yes,yes
+Bracci_2010,Bracci_2010_exp2,Bracci_2010,BM,static,15,TAL,50,-62,2,whole bodies + body parts > hands + chairs,10.1152/jn.00215.2010,yes,yes
+Bracci_2010,Bracci_2010_exp2,Bracci_2010,BM,static,15,TAL,40,-44,-19,whole bodies + body parts > hands + chairs,10.1152/jn.00215.2010,yes,yes
+Cross_2010,Cross_2010,Cross_2010,BM,static,18,MNI,-46,-74,0,bodies > objects,10.1007/s00221-009-2093-x,yes,yes
+Cross_2010,Cross_2010,Cross_2010,BM,static,18,MNI,48,-82,-2,bodies > objects,10.1007/s00221-009-2093-x,yes,yes
+Cross_2010,Cross_2010,Cross_2010,BM,static,18,MNI,-14,-60,-36,bodies > objects,10.1007/s00221-009-2093-x,yes,yes
+Cross_2010,Cross_2010,Cross_2010,BM,static,18,MNI,28,10,-8,bodies > objects,10.1007/s00221-009-2093-x,yes,yes
+Cross_2010,Cross_2010,Cross_2010,BM,static,18,MNI,44,-60,-26,bodies > objects,10.1007/s00221-009-2093-x,yes,yes
+Cross_2010,Cross_2010,Cross_2010,BM,static,18,MNI,-6,-38,18,bodies > objects,10.1007/s00221-009-2093-x,yes,yes
+Cross_2010,Cross_2010,Cross_2010,BM,static,18,MNI,-8,-14,-4,bodies > objects,10.1007/s00221-009-2093-x,yes,yes
+Cross_2010,Cross_2010,Cross_2010,BM,static,18,MNI,-8,-52,-52,bodies > objects,10.1007/s00221-009-2093-x,yes,yes
+Orgs_2016,Orgs_2016_exp1,Orgs_2016,BM,static,24,MNI,52,-54,4,bodies > nonbodies,10.1093/cercor/bhv262,yes,yes
+Orgs_2016,Orgs_2016_exp1,Orgs_2016,BM,static,24,MNI,56,-68,0,bodies > nonbodies,10.1093/cercor/bhv262,yes,yes
+Orgs_2016,Orgs_2016_exp1,Orgs_2016,BM,static,24,MNI,-56,-68,2,bodies > nonbodies,10.1093/cercor/bhv262,yes,yes
+Orgs_2016,Orgs_2016_exp1,Orgs_2016,BM,static,24,MNI,-52,-46,12,bodies > nonbodies,10.1093/cercor/bhv262,yes,yes
+Hodzic_2009a,Hodzic_2009a,Hodzic_2009a,BM,static,16,TAL,45,-63,0,bodies > objects,10.1002/hbm.20558,yes,yes
+Hodzic_2009a,Hodzic_2009a,Hodzic_2009a,BM,static,16,TAL,43,-65,8,bodies > objects,10.1002/hbm.20558,yes,yes
+Hodzic_2009a,Hodzic_2009a,Hodzic_2009a,BM,static,16,TAL,-46,-64,1,bodies > objects,10.1002/hbm.20558,yes,yes
+Hodzic_2009a,Hodzic_2009a,Hodzic_2009a,BM,static,16,TAL,19,-65,50,bodies > objects,10.1002/hbm.20558,yes,yes
+Hodzic_2009a,Hodzic_2009a,Hodzic_2009a,BM,static,16,TAL,33,-45,50,bodies > objects,10.1002/hbm.20558,yes,yes
+Hodzic_2009a,Hodzic_2009a,Hodzic_2009a,BM,static,16,TAL,42,1,33,bodies > objects,10.1002/hbm.20558,yes,yes
+Hodzic_2009b,Hodzic_2009b,Hodzic_2009b,BM,static,10,TAL,42,-63,10,bodies > objects,10.1016/j.neuroimage.2009.01.027,yes,yes
+Hodzic_2009b,Hodzic_2009b,Hodzic_2009b,BM,static,10,TAL,38,-65,-15,bodies > objects,10.1016/j.neuroimage.2009.01.027,yes,yes
+Hodzic_2009b,Hodzic_2009b,Hodzic_2009b,BM,static,10,TAL,-43,-73,-7,bodies > objects,10.1016/j.neuroimage.2009.01.027,yes,yes
+Hodzic_2009b,Hodzic_2009b,Hodzic_2009b,BM,static,10,TAL,30,-52,33,bodies > objects,10.1016/j.neuroimage.2009.01.027,yes,yes
+Kitada_2009,Kitada_2009,Kitada_2009,BM,static,16,MNI,54,-70,8,body parts > objects,10.1162/jocn.2009.21115,yes,yes
+Kitada_2009,Kitada_2009,Kitada_2009,BM,static,16,MNI,16,-92,-8,body parts > objects,10.1162/jocn.2009.21115,yes,yes
+Kitada_2009,Kitada_2009,Kitada_2009,BM,static,16,MNI,50,-64,-10,body parts > objects,10.1162/jocn.2009.21115,yes,yes
+Kitada_2009,Kitada_2009,Kitada_2009,BM,static,16,MNI,14,-94,-4,body parts > objects,10.1162/jocn.2009.21115,yes,yes
+Kitada_2009,Kitada_2009,Kitada_2009,BM,static,16,MNI,56,-62,0,body parts > objects,10.1162/jocn.2009.21115,yes,yes
+Kitada_2009,Kitada_2009,Kitada_2009,BM,static,16,MNI,56,-62,22,body parts > objects,10.1162/jocn.2009.21115,yes,yes
+Kitada_2009,Kitada_2009,Kitada_2009,BM,static,16,MNI,-12,-58,6,body parts > objects,10.1162/jocn.2009.21115,yes,yes
+Kitada_2009,Kitada_2009,Kitada_2009,BM,static,16,MNI,-12,-68,42,body parts > objects,10.1162/jocn.2009.21115,yes,yes
+Kitada_2009,Kitada_2009,Kitada_2009,BM,static,16,MNI,-48,-78,0,body parts > objects,10.1162/jocn.2009.21115,yes,yes
+Kitada_2009,Kitada_2009,Kitada_2009,BM,static,16,MNI,-42,-82,-10,body parts > objects,10.1162/jocn.2009.21115,yes,yes
+Kitada_2009,Kitada_2009,Kitada_2009,BM,static,16,MNI,-54,-62,2,body parts > objects,10.1162/jocn.2009.21115,yes,yes
+Kitada_2009,Kitada_2009,Kitada_2009,BM,static,16,MNI,-34,-78,32,body parts > objects,10.1162/jocn.2009.21115,yes,yes
+Kitada_2009,Kitada_2009,Kitada_2009,BM,static,16,MNI,30,-80,28,body parts > objects,10.1162/jocn.2009.21115,yes,yes
+Kitada_2009,Kitada_2009,Kitada_2009,BM,static,16,MNI,4,-40,22,body parts > objects,10.1162/jocn.2009.21115,yes,yes
+Kitada_2009,Kitada_2009,Kitada_2009,BM,static,16,MNI,22,-52,58,body parts > objects,10.1162/jocn.2009.21115,yes,yes
+Kitada_2009,Kitada_2009,Kitada_2009,BM,static,16,MNI,46,-28,42,body parts > objects,10.1162/jocn.2009.21115,yes,yes
+Downing_2007,Downing_2007,Downing_2007,BM,static,16,TAL,-51,-68,3,bodies > chairs、body parts > object parts,10.1523/JNEUROSCI.3619-06.2007,yes,yes
+Downing_2007,Downing_2007,Downing_2007,BM,static,16,TAL,51,-67,3,bodies > chairs、body parts > object parts,10.1523/JNEUROSCI.3619-06.2007,yes,yes
+Downing_2007,Downing_2007,Downing_2007,BM,static,16,TAL,-48,-67,6,bodies > chairs、body parts > object parts,10.1523/JNEUROSCI.3619-06.2007,yes,yes
+Downing_2007,Downing_2007,Downing_2007,BM,static,16,TAL,48,-70,3,bodies > chairs、body parts > object parts,10.1523/JNEUROSCI.3619-06.2007,yes,yes
+Van_2014,Van_2014,Van_2014,BM,static,20,TAL,28,28,-7,bodies >  triangles,10.1002/hbm.22195,yes,yes
+Van_2014,Van_2014,Van_2014,BM,static,20,TAL,43,-71,-2,bodies >  triangles,10.1002/hbm.22195,yes,yes
+Van_2014,Van_2014,Van_2014,BM,static,20,TAL,16,-90,16,bodies >  triangles,10.1002/hbm.22195,yes,yes
+Van_2014,Van_2014,Van_2014,BM,static,20,TAL,46,26,20,bodies >  triangles,10.1002/hbm.22195,yes,yes
+Van_2014,Van_2014,Van_2014,BM,static,20,TAL,20,-5,-9,bodies >  triangles,10.1002/hbm.22195,yes,yes
+Van_2014,Van_2014,Van_2014,BM,static,20,TAL,14,-26,3,bodies >  triangles,10.1002/hbm.22195,yes,yes
+Van_2014,Van_2014,Van_2014,BM,static,20,TAL,-38,-36,-17,bodies >  triangles,10.1002/hbm.22195,yes,yes
+Van_2014,Van_2014,Van_2014,BM,static,20,TAL,-6,-95,6,bodies >  triangles,10.1002/hbm.22195,yes,yes
+Van_2014,Van_2014,Van_2014,BM,static,20,TAL,-22,-5,-9,bodies >  triangles,10.1002/hbm.22195,yes,yes
+Van_2014,Van_2014,Van_2014,BM,static,20,TAL,-19,-26,0,bodies >  triangles,10.1002/hbm.22195,yes,yes
+Peelen_2005,Peelen_2005_exp1,Peelen_2005_exp1,BM,static,22,TAL,40,-43,-17,bodies > tools,10.1152/jn.00513.2004,yes,yes
+Peelen_2005,Peelen_2005_exp1,Peelen_2005_exp1,BM,static,22,TAL,45,-65,2,bodies > tools,10.1152/jn.00513.2004,yes,yes
+Peelen_2005,Peelen_2005_exp2,Peelen_2005_exp2,BM,static,8,TAL,41,-38,-21,Stick Bodies > Scrambled Bodies,10.1152/jn.00513.2004,yes,yes
+Peelen_2005,Peelen_2005_exp2,Peelen_2005_exp2,BM,static,8,TAL,-49,-74,9,Stick Bodies > Scrambled Bodies,10.1152/jn.00513.2004,yes,yes
+Peelen_2005,Peelen_2005_exp2,Peelen_2005_exp2,BM,static,8,TAL,47,-62,6,Stick Bodies > Scrambled Bodies,10.1152/jn.00513.2004,yes,yes
+Aleong_2010,Aleong_2010,Aleong_2010,BM,static,18,MNI,-43,-70,4,bodies > scrambled bodies,https://doi.org/10.1162/jocn.2009.21211,yes,yes
+Aleong_2010,Aleong_2010,Aleong_2010,BM,static,18,MNI,55,-68,-3,bodies > scrambled bodies,https://doi.org/10.1162/jocn.2009.21211,yes,yes
+Aleong_2010,Aleong_2010,Aleong_2010,BM,static,18,MNI,-40,-55,-17,bodies > scrambled bodies,https://doi.org/10.1162/jocn.2009.21211,yes,yes
+Aleong_2010,Aleong_2010,Aleong_2010,BM,static,18,MNI,48,-51,-21,bodies > scrambled bodies,https://doi.org/10.1162/jocn.2009.21211,yes,yes
+Aleong_2010,Aleong_2010,Aleong_2010,BM,static,18,MNI,-30,-60,51,bodies > scrambled bodies,https://doi.org/10.1162/jocn.2009.21211,yes,yes
+Peelen_2009,Peelen_2009,Peelen_2009,BM,static,22,TAL,41,-42,15,Bodies > Tools,10.1111/j.1467-7687.2009.00916.x,yes,yes

@@ -1,0 +1,21 @@
+input: data/coordinates.csv
+output: results
+target: ale_2mm
+n_iters: 10000
+n_cores: 4
+voxel_threshold: 0.001
+alpha: 0.05
+min_experiments: 17
+recommended_experiments: 20
+seed: 20261203
+groups: [SI_dynamic, SI_static, BM_dynamic, BM_static, FP_dynamic, FP_static, SI_all, BM_all, FP_all]
+contrasts:
+  - [SI_dynamic, SI_static]
+  - [BM_dynamic, BM_static]
+  - [FP_dynamic, FP_static]
+conjunctions:
+  - [SI_dynamic, SI_static]
+  - [BM_dynamic, BM_static]
+  - [FP_dynamic, FP_static]
+  - [SI_dynamic, BM_dynamic, FP_dynamic]
+  - [SI_static, BM_static, FP_static]

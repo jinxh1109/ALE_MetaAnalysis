@@ -1,0 +1,37 @@
+Sample_ID,N,papers,experiments,conditions,domains,foci
+Aleong_2010,18,Aleong_2010,Aleong_2010,static,BM,5
+Atkinson_2023,33,Atkinson_2023,Atkinson_2023,dynamic,BM,6
+Beauchamp_2003,9,Beauchamp_2003,Beauchamp_2003,dynamic,BM,4
+Biehl_2017,19,Biehl_2017,Biehl_2017,dynamic,BM,2
+Bracci_2010,15,Bracci_2010,Bracci_2010_exp1; Bracci_2010_exp2,static,BM,8
+Calvo-Merino_2004,29,Calvo-Merino_2004,Calvo-Merino_2004,dynamic,BM,7
+Cross_2006,10,Cross_2006,Cross_2006,dynamic,BM,11
+Cross_2010,18,Cross_2010,Cross_2010,static,BM,8
+Downing_2007,16,Downing_2007,Downing_2007,static,BM,4
+Gre`zes_2001,10,Gre`zes_2001,Gre`zes_2001_exp1; Gre`zes_2001_exp2; Gre`zes_2001_exp3,dynamic,BM,9
+Grèzes_2007,16,Grèzes_2007,Grèzes_2007,dynamic,BM,17
+Hodzic_2009a,16,Hodzic_2009a,Hodzic_2009a,static,BM,6
+Hodzic_2009b,10,Hodzic_2009b,Hodzic_2009b,static,BM,4
+Iseki_2008,16,Iseki_2008,Iseki_2008_exp1; Iseki_2008_exp2,dynamic,BM,21
+Jastorff_2009,20,Jastorff_2009,Jastorff_2009,dynamic,BM,6
+Jastorff_2016,21,Jastorff_2016,Jastorff_2016_exp1; Jastorff_2016_exp2,dynamic,BM,21
+Jung_2009,15,Jung_2009,Jung_2009,dynamic,BM,24
+Kitada_2009,16,Kitada_2009,Kitada_2009,static,BM,16
+Michels_2005,4,Michels_2005,Michels_2005_exp1,dynamic,BM,18
+Orgs_2016,24,Orgs_2016,Orgs_2016_exp1,static,BM,4
+Peelen_2005_exp1,22,Peelen_2005,Peelen_2005_exp1,static,BM,2
+Peelen_2005_exp2,8,Peelen_2005,Peelen_2005_exp2,static,BM,3
+Peelen_2006,18,Peelen_2006,Peelen_2006_exp1,dynamic,BM,8
+Peelen_2009,22,Peelen_2009,Peelen_2009,static,BM,1
+Peuskens_2005,6,Peuskens_2005,Peuskens_2005_exp1,dynamic,BM,5
+Pichon_2008,16,Pichon_2008,Pichon_2008,dynamic,BM,12
+Puglia_2017,51,Puglia_2017,Puglia_2017,dynamic,BM,10
+Ross_2014_2019_pending,26,Ross_2014; Ross_2019,Ross_2014; Ross_2019,dynamic,BM,21
+Santi_2003,10,Santi_2003,Santi_2003,dynamic,BM,14
+Saygin_2004,12,Saygin_2004,Saygin_2004,dynamic,BM,3
+Servos_2002,10,Servos_2002,Servos_2002,dynamic,BM,2
+Sokolov_2018,15,Sokolov_2018,Sokolov_2018,dynamic,BM,7
+Vaina_2001,5,Vaina_2001,Vaina_2001,dynamic,BM,36
+Van_2014,20,Van_2014,Van_2014,static,BM,10
+Willems_2010,32,Willems_2010,Willems_2010,static,BM,37
+Zentgraf_2005,10,Zentgraf_2005,Zentgraf_2005,dynamic,BM,21

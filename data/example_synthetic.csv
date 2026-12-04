@@ -1,0 +1,4 @@
+Study_ID,Experiment_ID,Sample_ID,Domain,Stimulus,N,Space,x,y,z,Contrast,DOI,Whole_brain,Include
+DEMO1,E1,S1,BM,static,24,MNI,46,-72,2,body > objects,,yes,yes
+DEMO1,E1,S1,BM,static,24,MNI,-48,-70,4,body > objects,,yes,yes
+DEMO2,E2,S2,BM,dynamic,30,MNI,48,-66,6,body > scrambled,,yes,yes

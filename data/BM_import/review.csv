@@ -1,0 +1,43 @@
+﻿Review_ID,Study_ID,Experiment_ID,Stimulus,N,Space,Contrast,Whole_brain,Source_Include,Sample_ID,Decision,Notes,Foci,Source_sheet,Source_rows
+Aleong_2010,Aleong_2010,Aleong_2010,static,18,MNI,bodies > scrambled bodies,yes,Yes,Aleong_2010,include,,5,Static Coordinates,rows 104-108
+Atkinson_2023,Atkinson_2023,Atkinson_2023,dynamic,33,MNI,biological > scrambled motion,yes,Yes,Atkinson_2023,include,,6,Dynamic Coordinates,rows 2-7
+Beauchamp_2003,Beauchamp_2003,Beauchamp_2003,dynamic,9,TAL,human > tool,yes,Yes,Beauchamp_2003,include,,4,Dynamic Coordinates,rows 8-11
+Biehl_2017,Biehl_2017,Biehl_2017,dynamic,19,MNI,biological > random motion,yes,Yes,Biehl_2017,include,,2,Dynamic Coordinates,rows 12-13
+Bracci_2010_exp1,Bracci_2010,Bracci_2010_exp1,static,15,TAL,whole bodies + body parts > chairs,yes,Yes,Bracci_2010,include,,4,Static Coordinates,rows 2-5
+Bracci_2010_exp2,Bracci_2010,Bracci_2010_exp2,static,15,TAL,whole bodies + body parts > hands + chairs,yes,Yes,Bracci_2010,include,,4,Static Coordinates,rows 6-9
+Calvo-Merino_2004,Calvo-Merino_2004,Calvo-Merino_2004,dynamic,29,MNI,biological motion > basline,yes,Yes,Calvo-Merino_2004,include,,7,Dynamic Coordinates,rows 14-20
+Cross_2006,Cross_2006,Cross_2006,dynamic,10,MNI,dance movements>baseline,yes,Yes,Cross_2006,include,,11,Dynamic Coordinates,rows 21-31
+Cross_2010,Cross_2010,Cross_2010,static,18,MNI,bodies > objects,yes,Yes,Cross_2010,include,,8,Static Coordinates,rows 10-17
+Downing_2007,Downing_2007,Downing_2007,static,16,TAL,bodies > chairs、body parts > object parts,yes,Yes,Downing_2007,include,,4,Static Coordinates,rows 48-51
+Gre`zes_2001_exp1,Gre`zes_2001,Gre`zes_2001_exp1,dynamic,10,MNI,point-light walker>random dots,yes,Yes,Gre`zes_2001,include,,3,Dynamic Coordinates,rows 32-34
+Gre`zes_2001_exp2,Gre`zes_2001,Gre`zes_2001_exp2,dynamic,10,MNI,point-light walker>random dot cube,yes,Yes,Gre`zes_2001,include,,3,Dynamic Coordinates,rows 35-37
+Gre`zes_2001_exp3,Gre`zes_2001,Gre`zes_2001_exp3,dynamic,10,MNI,point-light walker>inverted point-light walker,yes,Yes,Gre`zes_2001,include,,3,Dynamic Coordinates,rows 38-40
+Grèzes_2007,Grèzes_2007,Grèzes_2007,dynamic,16,MNI,biological  > scrambled motion,yes,Yes,Grèzes_2007,include,,17,Dynamic Coordinates,rows 41-57
+Hodzic_2009a,Hodzic_2009a,Hodzic_2009a,static,16,TAL,bodies > objects,yes,Yes,Hodzic_2009a,include,Check overlap across Hodzic publications; Whole-brain status not recorded; verify original table; Coordinate ID mismatch; experiment link used; verify source,6,Static Coordinates,rows 22-27
+Hodzic_2009b,Hodzic_2009b,Hodzic_2009b,static,10,TAL,bodies > objects,yes,Yes,Hodzic_2009b,include,Check overlap across Hodzic publications; Whole-brain status not recorded; verify original table,4,Static Coordinates,rows 28-31
+Iseki_2008_exp1,Iseki_2008,Iseki_2008_exp1,dynamic,16,MNI,biological > scrambled motion,yes,Yes,Iseki_2008,include,,11,Dynamic Coordinates,rows 58-68
+Iseki_2008_exp2,Iseki_2008,Iseki_2008_exp2,dynamic,16,MNI,biological motion > baseline,yes,Yes,Iseki_2008,include,,10,Dynamic Coordinates,rows 69-78
+Jastorff_2009,Jastorff_2009,Jastorff_2009,dynamic,20,MNI,biological > scrambled motion,yes,Yes,Jastorff_2009,include,,6,Dynamic Coordinates,rows 79-84
+Jastorff_2016_exp1,Jastorff_2016,Jastorff_2016_exp1,dynamic,21,MNI,biological > rotating body,yes,Yes,Jastorff_2016,include,,10,Dynamic Coordinates,rows 85-94
+Jastorff_2016_exp2,Jastorff_2016,Jastorff_2016_exp2,dynamic,21,MNI,biological > scrambled motion,yes,Yes,Jastorff_2016,include,,11,Dynamic Coordinates,rows 95-105
+Jung_2009,Jung_2009,Jung_2009,dynamic,15,MNI,biological > scrambled motion,yes,Yes,Jung_2009,include,,24,Dynamic Coordinates,rows 106-129
+Kitada_2009,Kitada_2009,Kitada_2009,static,16,MNI,body parts > objects,yes,Yes,Kitada_2009,include,,16,Static Coordinates,rows 32-47
+Michels_2005_exp1,Michels_2005,Michels_2005_exp1,dynamic,4,TAL,"classic point-light walker, sequential position walker, classic static walker and sequential static walker > baseline",yes,Yes,Michels_2005,include,,18,Dynamic Coordinates,rows 130-147
+Orgs_2016_exp1,Orgs_2016,Orgs_2016_exp1,static,24,MNI,bodies > nonbodies,yes,Yes,Orgs_2016,include,,4,Static Coordinates,rows 18-21
+Peelen_2005_exp1,Peelen_2005,Peelen_2005_exp1,static,22,TAL,bodies > tools,yes,Yes,Peelen_2005_exp1,include,Different N across contrasts: confirm cohort independence/overlap; Whole-brain status not recorded; verify original table; Duplicate coordinate ID in workbook (rows retained),2,Static Coordinates,rows 62-63
+Peelen_2005_exp2,Peelen_2005,Peelen_2005_exp2,static,8,TAL,Stick Bodies > Scrambled Bodies,yes,Yes,Peelen_2005_exp2,include,Different N across contrasts: confirm cohort independence/overlap; Whole-brain status not recorded; verify original table; Coordinate ID mismatch; experiment link used; verify source; Duplicate coordinate ID in workbook (rows retained),3,Static Coordinates,rows 64-66
+Peelen_2006_exp1,Peelen_2006,Peelen_2006_exp1,dynamic,18,TAL,biological > scrambled motion,yes,Yes,Peelen_2006,include,Whole-brain status not recorded; verify original table; Coordinate ID mismatch; experiment link used; verify source,8,Dynamic Coordinates,rows 148-155
+Peelen_2009,Peelen_2009,Peelen_2009,static,22,TAL,Bodies > Tools,yes,Yes,Peelen_2009,include,,1,Static Coordinates,rows 109-109
+Peuskens_2005_exp1,Peuskens_2005,Peuskens_2005_exp1,dynamic,6,MNI,biological > scrambled motion,yes,Yes,Peuskens_2005,include,Whole-brain status not recorded; verify original table; Coordinate ID mismatch; experiment link used; verify source,5,Dynamic Coordinates,rows 156-160
+Pichon_2008,Pichon_2008,Pichon_2008,dynamic,16,MNI,biological  > scrambled motion,yes,Yes,Pichon_2008,include,,12,Dynamic Coordinates,rows 161-172
+Puglia_2017,Puglia_2017,Puglia_2017,dynamic,51,MNI,biological > scrambled motion,yes,Yes,Puglia_2017,include,,10,Dynamic Coordinates,rows 173-182
+Ross_2014,Ross_2014,Ross_2014,dynamic,26,MNI,moving bodies > moving objects,yes,Yes,Ross_2014_2019_pending,include,Potential same participants across Ross 2014 and 2019; verify; Whole-brain status not recorded; verify original table,11,Dynamic Coordinates,rows 183-193
+Ross_2019,Ross_2019,Ross_2019,dynamic,26,MNI,moving bodies > moving objects,yes,Yes,Ross_2014_2019_pending,include,Potential same participants across Ross 2014 and 2019; verify; Whole-brain status not recorded; verify original table,10,Dynamic Coordinates,rows 194-203
+Santi_2003,Santi_2003,Santi_2003,dynamic,10,TAL,biological > scrambled  motion,yes,Yes,Santi_2003,include,,14,Dynamic Coordinates,rows 204-217
+Saygin_2004,Saygin_2004,Saygin_2004,dynamic,12,TAL,biological > scrambled motion,yes,Yes,Saygin_2004,include,,3,Dynamic Coordinates,rows 220-222
+Servos_2002,Servos_2002,Servos_2002,dynamic,10,TAL,biological > scrambled  motion,yes,Yes,Servos_2002,include,,2,Dynamic Coordinates,rows 218-219
+Sokolov_2018,Sokolov_2018,Sokolov_2018,dynamic,15,MNI,biological > scrambled  motion,yes,Yes,Sokolov_2018,include,,7,Dynamic Coordinates,rows 223-229
+Vaina_2001,Vaina_2001,Vaina_2001,dynamic,5,TAL,biological motion > baseline,yes,Yes,Vaina_2001,include,,36,Dynamic Coordinates,rows 230-265
+Van_2014,Van_2014,Van_2014,static,20,TAL,bodies >  triangles,yes,Yes,Van_2014,include,,10,Static Coordinates,rows 52-61
+Willems_2010,Willems_2010,Willems_2010,static,32,MNI,bodies > chairs,yes,Yes,Willems_2010,include,Newest workbook combines 37 coordinates (previous review 22); verify whether total N=32 is appropriate and whether left/right handed groups are independent.,37,Static Coordinates,rows 67-103
+Zentgraf_2005,Zentgraf_2005,Zentgraf_2005,dynamic,10,MNI,biological motion > baseline,yes,Yes,Zentgraf_2005,include,,21,Dynamic Coordinates,rows 266-286
