@@ -1,14 +1,15 @@
 from pathlib import Path
 import json
+import warnings
 import numpy as np
 import pandas as pd
 
-def dataset(rows,target):
+def dataset(rows,target,*,allow_outside_mask=False):
     from nimare.dataset import Dataset
     from .data import payload
     if rows.empty: raise ValueError('Empty group')
     ds=Dataset(payload(rows),target=target)
-    # Reject foci outside the actual inference mask rather than silently clipping.
+    # Check the actual inference mask after coordinate conversion.
     import nibabel as nib
     mask=ds.masker.mask_img_
     xyz=ds.coordinates[['x','y','z']].to_numpy()
@@ -18,7 +19,10 @@ def dataset(rows,target):
     ids=np.flatnonzero(good)
     good[ids]=np.asarray(mask.dataobj)[tuple(ijk[ids].T)]>0
     if not good.all():
-        raise ValueError(f'{(~good).sum()} foci outside ALE mask; inspect coordinate space and mask.')
+        message = f'{(~good).sum()} foci outside ALE mask; inspect coordinate space and mask.'
+        if not allow_outside_mask:
+            raise ValueError(message)
+        warnings.warn(f'{message} Continuing with the original inference mask.', stacklevel=2)
     return ds
 
 def main_ale(ds,cfg,out, fixed_fwhm=None, fdr=False):

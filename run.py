@@ -41,7 +41,8 @@ def main():
             return None
         if n<cfg['recommended_experiments']: print(f'WARNING {g}: only {n} independent samples')
         return r
-    def ds(r): return dataset(r,cfg['target'])
+    def ds(r):
+        return dataset(r, cfg['target'], allow_outside_mask=cfg.get('allow_outside_mask', False))
     if a.stage in ('main','paper-style','sensitivity'):
         for g in ([a.group] if a.group else cfg['groups']):
             r=rows(g)
