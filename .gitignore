@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/results/
+/data/BM_import/candidate_coordinates.csv
+/data/BM_import/missing_coordinates.csv
+/data/BM_import/_update/

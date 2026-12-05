@@ -1,0 +1,13 @@
+input: data/SI/coordinates.csv
+output: results/si_5000
+target: ale_2mm
+n_iters: 5000
+n_cores: 4
+voxel_threshold: 0.001
+alpha: 0.05
+min_experiments: 17
+recommended_experiments: 20
+seed: 20261203
+groups: [SI_dynamic, SI_static]
+contrasts: [[SI_dynamic, SI_static]]
+conjunctions: [[SI_dynamic, SI_static]]
