@@ -1,5 +1,6 @@
 input: data/SI/coordinates.csv
 output: results/si_5000
+allow_outside_mask: true
 target: ale_2mm
 n_iters: 5000
 n_cores: 4

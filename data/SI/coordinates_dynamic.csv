@@ -1,0 +1,262 @@
+﻿Study_ID,Experiment_ID,Sample_ID,Domain,Stimulus,N,Space,x,y,z,Contrast,Whole_brain,Include
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,-32.0,20.0,50.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,28.0,18.0,52.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,-2.0,60.0,32.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,0.0,60.0,18.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,-2.0,66.0,4.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,2.0,54.0,-8.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,-42.0,32.0,-14.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,0.0,-60.0,58.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,16.0,-94.0,28.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,-12.0,-80.0,-10.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,-8.0,-78.0,-8.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,-42.0,-74.0,10.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,48.0,-76.0,2.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,48.0,-70.0,12.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,62.0,-42.0,12.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,58.0,-2.0,-24.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,54.0,8.0,-24.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,-20.0,-6.0,-26.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,28.0,-4.0,-24.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,-36.0,6.0,-9.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,44.0,14.0,-12.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,8.0,-78.0,-24.0,social interactions > individual actions,yes,yes
+Akitsuki_2009,Akitsuki_2009_C01,Akitsuki_2009_S01,SI,dynamic,26,MNI,0.0,-32.0,-22.0,social interactions > individual actions,yes,yes
+Atkinson_2023,Atkinson_2023_C01,Atkinson_2023_S01,SI,dynamic,33,MNI,48.0,0.0,-27.0,social interactions > individual actions,yes,yes
+Atkinson_2023,Atkinson_2023_C01,Atkinson_2023_S01,SI,dynamic,33,MNI,12.0,-30.0,-36.0,social interactions > individual actions,yes,yes
+Atkinson_2023,Atkinson_2023_C01,Atkinson_2023_S01,SI,dynamic,33,MNI,-9.0,-33.0,48.0,social interactions > individual actions,yes,yes
+Atkinson_2023,Atkinson_2023_C01,Atkinson_2023_S01,SI,dynamic,33,MNI,-24.0,-6.0,-9.0,social interactions > individual actions,yes,yes
+Atkinson_2023,Atkinson_2023_C01,Atkinson_2023_S01,SI,dynamic,33,MNI,-54.0,-33.0,42.0,social interactions > individual actions,yes,yes
+Becchio_2012,Becchio_2012_C01,Becchio_2012_S01,SI,dynamic,16,MNI,63.0,-32.0,-12.0,social interactions > individual actions,yes,yes
+Becchio_2012,Becchio_2012_C01,Becchio_2012_S01,SI,dynamic,16,MNI,-60.0,-46.0,40.0,social interactions > individual actions,yes,yes
+Becchio_2012,Becchio_2012_C01,Becchio_2012_S01,SI,dynamic,16,MNI,-60.0,-53.0,28.0,social interactions > individual actions,yes,yes
+Becchio_2012,Becchio_2012_C01,Becchio_2012_S01,SI,dynamic,16,MNI,42.0,18.0,20.0,social interactions > individual actions,yes,yes
+Becchio_2012,Becchio_2012_C01,Becchio_2012_S01,SI,dynamic,16,MNI,-42.0,11.0,24.0,social interactions > individual actions,yes,yes
+Becchio_2012,Becchio_2012_C01,Becchio_2012_S01,SI,dynamic,16,MNI,0.0,28.0,40.0,social interactions > individual actions,yes,yes
+Bellot_2021,Bellot_2021_C01,Bellot_2021_S01,SI,dynamic,20,MNI,-49.0,-57.0,11.0,social interactions > parallel actions,yes,yes
+Bellot_2021,Bellot_2021_C01,Bellot_2021_S01,SI,dynamic,20,MNI,43.0,-57.0,9.0,social interactions > parallel actions,yes,yes
+Bellot_2021,Bellot_2021_C01,Bellot_2021_S01,SI,dynamic,20,MNI,-47.0,-73.0,6.0,social interactions > parallel actions,yes,yes
+Bellot_2021,Bellot_2021_C01,Bellot_2021_S01,SI,dynamic,20,MNI,43.0,-64.0,6.0,social interactions > parallel actions,yes,yes
+Bellot_2021,Bellot_2021_C01,Bellot_2021_S01,SI,dynamic,20,MNI,-53.0,-15.0,39.0,social interactions > parallel actions,yes,yes
+Bellot_2021,Bellot_2021_C01,Bellot_2021_S01,SI,dynamic,20,MNI,47.0,-15.0,39.0,social interactions > parallel actions,yes,yes
+Bellot_2021,Bellot_2021_C01,Bellot_2021_S01,SI,dynamic,20,MNI,-53.0,-5.0,42.0,social interactions > parallel actions,yes,yes
+Bellot_2021,Bellot_2021_C01,Bellot_2021_S01,SI,dynamic,20,MNI,50.0,-5.0,35.0,social interactions > parallel actions,yes,yes
+Bellot_2021,Bellot_2021_C01,Bellot_2021_S01,SI,dynamic,20,MNI,-51.0,-68.0,9.0,social interactions > parallel actions,yes,yes
+Bellot_2021,Bellot_2021_C01,Bellot_2021_S01,SI,dynamic,20,MNI,-53.0,8.0,17.0,social interactions > parallel actions,yes,yes
+Bellot_2021,Bellot_2021_C01,Bellot_2021_S01,SI,dynamic,20,MNI,-40.0,1.0,33.0,social interactions > parallel actions,yes,yes
+Bellot_2021,Bellot_2021_C01,Bellot_2021_S01,SI,dynamic,20,MNI,43.0,-15.0,10.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,-3.0,54.0,27.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,24.0,15.0,-18.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,-39.0,24.0,-15.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,-51.0,30.0,12.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,-45.0,3.0,18.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,54.0,27.0,9.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,3.0,12.0,54.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,-9.0,21.0,57.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,-30.0,0.0,57.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,-45.0,-3.0,54.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,45.0,12.0,42.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,24.0,-60.0,63.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,24.0,-51.0,57.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,-42.0,-48.0,54.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,42.0,-72.0,18.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,-51.0,-51.0,21.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,-48.0,-63.0,12.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,51.0,-3.0,-21.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,57.0,-36.0,-18.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,45.0,-42.0,-21.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,54.0,-54.0,0.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,9.0,18.0,0.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,-9.0,9.0,6.0,social interactions > parallel actions,yes,yes
+Centelles_2011,Centelles_2011_C01,Centelles_2011_S01,SI,dynamic,14,MNI,-3.0,-9.0,0.0,social interactions > parallel actions,yes,yes
+Chambon_2017,Chambon_2017_C01,Chambon_2017_S01,SI,dynamic,18,MNI,6.0,39.0,39.0,social interactions> individual actions,yes,yes
+Chambon_2017,Chambon_2017_C01,Chambon_2017_S01,SI,dynamic,18,MNI,-6.0,-42.0,24.0,social interactions> individual actions,yes,yes
+Chambon_2017,Chambon_2017_C01,Chambon_2017_S01,SI,dynamic,18,MNI,-54.0,-39.0,18.0,social interactions> individual actions,yes,yes
+Chambon_2017,Chambon_2017_C01,Chambon_2017_S01,SI,dynamic,18,MNI,-45.0,-24.0,24.0,social interactions> individual actions,yes,yes
+Chambon_2017,Chambon_2017_C01,Chambon_2017_S01,SI,dynamic,18,MNI,6.0,54.0,15.0,social interactions> individual actions,yes,yes
+Dolcos_2012,Dolcos_2012_C01,Dolcos_2012_S01,SI,dynamic,18,MNI,13.81377751192404,-5.155577893987144,-18.291605275727647,social interactions> individual actions,yes,yes
+Dolcos_2012,Dolcos_2012_C01,Dolcos_2012_S01,SI,dynamic,18,MNI,-53.05299866425349,-49.17230639610707,24.084647404069432,social interactions> individual actions,yes,yes
+Dolcos_2012,Dolcos_2012_C01,Dolcos_2012_S01,SI,dynamic,18,MNI,52.74531385822614,-57.25470319241065,20.20160248391831,social interactions> individual actions,yes,yes
+Dolcos_2012,Dolcos_2012_C01,Dolcos_2012_S01,SI,dynamic,18,MNI,55.50201753843791,51.24910817761115,5.494475615476448,social interactions> individual actions,yes,yes
+Dolcos_2012,Dolcos_2012_C01,Dolcos_2012_S01,SI,dynamic,18,MNI,-45.56037353643302,-75.36188431466805,15.042919089872083,social interactions> individual actions,yes,yes
+Dolcos_2012,Dolcos_2012_C01,Dolcos_2012_S01,SI,dynamic,18,MNI,-41.27566531459518,-62.04775098756081,21.683539898522252,social interactions> individual actions,yes,yes
+Dolcos_2012,Dolcos_2012_C01,Dolcos_2012_S01,SI,dynamic,18,MNI,52.780400485890105,-43.70919142368556,30.21723326648431,social interactions> individual actions,yes,yes
+Dolcos_2012,Dolcos_2012_C01,Dolcos_2012_S01,SI,dynamic,18,MNI,1.4281350779876572,24.57037243808044,50.730565631039454,social interactions> individual actions,yes,yes
+Dolcos_2012,Dolcos_2012_C01,Dolcos_2012_S01,SI,dynamic,18,MNI,-46.07261277486124,24.7785798282364,-11.19248499108097,social interactions> individual actions,yes,yes
+Dolcos_2012,Dolcos_2012_C01,Dolcos_2012_S01,SI,dynamic,18,MNI,-50.26905819315893,22.266051421961784,-2.011972529878431,social interactions> individual actions,yes,yes
+Dolcos_2012,Dolcos_2012_C01,Dolcos_2012_S01,SI,dynamic,18,MNI,55.78066357013187,13.495655279489789,26.50059762262742,social interactions> individual actions,yes,yes
+Dolcos_2012,Dolcos_2012_C01,Dolcos_2012_S01,SI,dynamic,18,MNI,55.45471199284118,38.67534056656477,-5.717708424369281,social interactions> individual actions,yes,yes
+Dolcos_2012,Dolcos_2012_C01,Dolcos_2012_S01,SI,dynamic,18,MNI,48.485111255369866,7.676582433429915,48.261207042573616,social interactions> individual actions,yes,yes
+Dolcos_2012,Dolcos_2012_C01,Dolcos_2012_S01,SI,dynamic,18,MNI,52.56796850263028,22.192691982136566,29.153740924909375,social interactions> individual actions,yes,yes
+Dolcos_2012,Dolcos_2012_C01,Dolcos_2012_S01,SI,dynamic,18,MNI,40.006005398742474,5.052781218485827,56.385044046796935,social interactions> individual actions,yes,yes
+Dolcos_2012,Dolcos_2012_C01,Dolcos_2012_S01,SI,dynamic,18,MNI,-16.00913987552668,14.354326879025704,2.7188008915079642,social interactions> individual actions,yes,yes
+Dolcos_2012,Dolcos_2012_C01,Dolcos_2012_S01,SI,dynamic,18,MNI,13.895828387933372,18.763224732711375,2.005551988072254,social interactions> individual actions,yes,yes
+Dolcos_2012,Dolcos_2012_C01,Dolcos_2012_S01,SI,dynamic,18,MNI,52.71780434709843,-75.11550565470984,9.43257794185242,social interactions> individual actions,yes,yes
+Dolcos_2012,Dolcos_2012_C02,Dolcos_2012_S01,SI,dynamic,18,MNI,18.039302567483755,-1.2429912671746173,-23.12906420559111,social interactions > parallel actions,yes,yes
+Dolcos_2012,Dolcos_2012_C02,Dolcos_2012_S01,SI,dynamic,18,MNI,-20.414467150557797,-5.703109113055555,-22.313323500666304,social interactions > parallel actions,yes,yes
+Dolcos_2012,Dolcos_2012_C02,Dolcos_2012_S01,SI,dynamic,18,MNI,-57.34958450677273,-59.31421881246261,17.178130896751362,social interactions > parallel actions,yes,yes
+Dolcos_2012,Dolcos_2012_C02,Dolcos_2012_S01,SI,dynamic,18,MNI,-61.44281782558665,-34.39307243099967,50.82159035398094,social interactions > parallel actions,yes,yes
+Dolcos_2012,Dolcos_2012_C02,Dolcos_2012_S01,SI,dynamic,18,MNI,-45.44685394240217,-34.639686195920895,46.197732795293845,social interactions > parallel actions,yes,yes
+Dolcos_2012,Dolcos_2012_C02,Dolcos_2012_S01,SI,dynamic,18,MNI,-54.044531068714704,-30.80392955740127,41.51401156766403,social interactions > parallel actions,yes,yes
+Dolcos_2012,Dolcos_2012_C02,Dolcos_2012_S01,SI,dynamic,18,MNI,-36.72234583536554,-44.84933787533241,64.79693361250057,social interactions > parallel actions,yes,yes
+Dolcos_2012,Dolcos_2012_C02,Dolcos_2012_S01,SI,dynamic,18,MNI,38.947781288473294,-34.39087721070816,41.861862182417724,social interactions > parallel actions,yes,yes
+Dolcos_2012,Dolcos_2012_C02,Dolcos_2012_S01,SI,dynamic,18,MNI,-28.290545524334863,-54.79930427143469,45.46091256843151,social interactions > parallel actions,yes,yes
+Dolcos_2012,Dolcos_2012_C02,Dolcos_2012_S01,SI,dynamic,18,MNI,31.553112441243787,-41.23790380763009,50.327415309678784,social interactions > parallel actions,yes,yes
+Dolcos_2012,Dolcos_2012_C02,Dolcos_2012_S01,SI,dynamic,18,MNI,9.736517380807786,42.99906861359962,26.78564058351175,social interactions > parallel actions,yes,yes
+Dolcos_2012,Dolcos_2012_C02,Dolcos_2012_S01,SI,dynamic,18,MNI,14.033649457707277,30.078806528975008,24.474213404267527,social interactions > parallel actions,yes,yes
+Ebisch_2011,Ebisch_2011_C01,Ebisch_2011_S01,SI,dynamic,19,MNI,-38.31444806491118,-17.331009082860014,7.862641572543389,social interactions > individual actions,yes,yes
+Ebisch_2011,Ebisch_2011_C01,Ebisch_2011_S01,SI,dynamic,19,MNI,41.84278448972316,-17.822565813708128,8.098334190862833,social interactions > individual actions,yes,yes
+Ebisch_2011,Ebisch_2011_C01,Ebisch_2011_S01,SI,dynamic,19,MNI,-52.08802045617233,-26.074276176714,19.90609142320449,social interactions > individual actions,yes,yes
+Ebisch_2011,Ebisch_2011_C01,Ebisch_2011_S01,SI,dynamic,19,MNI,-55.313617036109406,-20.80644882253442,19.501366350983062,social interactions > individual actions,yes,yes
+Ebisch_2011,Ebisch_2011_C01,Ebisch_2011_S01,SI,dynamic,19,MNI,-57.298524691411096,-22.535206917613685,38.62754808132718,social interactions > individual actions,yes,yes
+Ebisch_2011,Ebisch_2011_C01,Ebisch_2011_S01,SI,dynamic,19,MNI,-53.16092114214018,-27.223748458560806,18.899613440222833,social interactions > individual actions,yes,yes
+Ebisch_2011,Ebisch_2011_C01,Ebisch_2011_S01,SI,dynamic,19,MNI,62.27527164571536,-36.1346041087516,17.20573985839997,social interactions > individual actions,yes,yes
+Ebisch_2011,Ebisch_2011_C01,Ebisch_2011_S01,SI,dynamic,19,MNI,-36.77586330849308,-44.30590778051287,58.06077356660204,social interactions > individual actions,yes,yes
+Ebisch_2011,Ebisch_2011_C01,Ebisch_2011_S01,SI,dynamic,19,MNI,34.75461248256669,-42.361766093379266,49.26969142595259,social interactions > individual actions,yes,yes
+Ebisch_2011,Ebisch_2011_C01,Ebisch_2011_S01,SI,dynamic,19,MNI,-56.28794742399,2.1342071474609727,41.00788834724884,social interactions > individual actions,yes,yes
+Ebisch_2011,Ebisch_2011_C01,Ebisch_2011_S01,SI,dynamic,19,MNI,53.70421649889894,6.423652739974397,31.57832930078651,social interactions > individual actions,yes,yes
+Ebisch_2011,Ebisch_2011_C01,Ebisch_2011_S01,SI,dynamic,19,MNI,-52.134779767388814,-61.71021828874052,-0.5240363032035331,social interactions > individual actions,yes,yes
+Ebisch_2011,Ebisch_2011_C01,Ebisch_2011_S01,SI,dynamic,19,MNI,54.75431805214199,-59.6699101657618,2.5378697095218294,social interactions > individual actions,yes,yes
+Eskenazi_2015,Eskenazi_2015_C01,Eskenazi_2015_S01,SI,dynamic,16,MNI,-52.0,-22.0,0.0,SI > PI (main effect),yes,yes
+Eskenazi_2015,Eskenazi_2015_C01,Eskenazi_2015_S01,SI,dynamic,16,MNI,24.0,-102.0,8.0,SI > PI (main effect),yes,yes
+Eskenazi_2015,Eskenazi_2015_C01,Eskenazi_2015_S01,SI,dynamic,16,MNI,-34.0,-80.0,2.0,SI > PI (main effect),yes,yes
+Eskenazi_2015,Eskenazi_2015_C02,Eskenazi_2015_S01,SI,dynamic,16,MNI,6.0,36.0,8.0,SI_intention > PI_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C02,Eskenazi_2015_S01,SI,dynamic,16,MNI,-12.0,-38.0,36.0,SI_intention > PI_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C02,Eskenazi_2015_S01,SI,dynamic,16,MNI,32.0,30.0,42.0,SI_intention > PI_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C02,Eskenazi_2015_S01,SI,dynamic,16,MNI,-24.0,6.0,68.0,SI_intention > PI_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C02,Eskenazi_2015_S01,SI,dynamic,16,MNI,-16.0,62.0,16.0,SI_intention > PI_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C02,Eskenazi_2015_S01,SI,dynamic,16,MNI,-32.0,-32.0,56.0,SI_intention > PI_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C02,Eskenazi_2015_S01,SI,dynamic,16,MNI,-18.0,0.0,-34.0,SI_intention > PI_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C02,Eskenazi_2015_S01,SI,dynamic,16,MNI,-20.0,-28.0,-14.0,SI_intention > PI_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C02,Eskenazi_2015_S01,SI,dynamic,16,MNI,-50.0,-20.0,8.0,SI_intention > PI_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C02,Eskenazi_2015_S01,SI,dynamic,16,MNI,52.0,-16.0,4.0,SI_intention > PI_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C02,Eskenazi_2015_S01,SI,dynamic,16,MNI,26.0,10.0,-12.0,SI_intention > PI_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C02,Eskenazi_2015_S01,SI,dynamic,16,MNI,24.0,2.0,16.0,SI_intention > PI_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C02,Eskenazi_2015_S01,SI,dynamic,16,MNI,48.0,-52.0,-28.0,SI_intention > PI_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C02,Eskenazi_2015_S01,SI,dynamic,16,MNI,22.0,-32.0,-28.0,SI_intention > PI_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C02,Eskenazi_2015_S01,SI,dynamic,16,MNI,-14.0,-34.0,-32.0,SI_intention > PI_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C03,Eskenazi_2015_S01,SI,dynamic,16,MNI,58.0,-20.0,6.0,SI_intention > II_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C03,Eskenazi_2015_S01,SI,dynamic,16,MNI,-50.0,-20.0,6.0,SI_intention > II_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C03,Eskenazi_2015_S01,SI,dynamic,16,MNI,-36.0,16.0,52.0,SI_intention > II_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C03,Eskenazi_2015_S01,SI,dynamic,16,MNI,-26.0,56.0,8.0,SI_intention > II_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C03,Eskenazi_2015_S01,SI,dynamic,16,MNI,42.0,20.0,48.0,SI_intention > II_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C03,Eskenazi_2015_S01,SI,dynamic,16,MNI,38.0,60.0,10.0,SI_intention > II_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C03,Eskenazi_2015_S01,SI,dynamic,16,MNI,-28.0,-40.0,62.0,SI_intention > II_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C03,Eskenazi_2015_S01,SI,dynamic,16,MNI,56.0,-24.0,56.0,SI_intention > II_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C03,Eskenazi_2015_S01,SI,dynamic,16,MNI,8.0,-44.0,68.0,SI_intention > II_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C03,Eskenazi_2015_S01,SI,dynamic,16,MNI,-10.0,28.0,60.0,SI_intention > II_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C03,Eskenazi_2015_S01,SI,dynamic,16,MNI,10.0,-44.0,12.0,SI_intention > II_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C03,Eskenazi_2015_S01,SI,dynamic,16,MNI,10.0,-94.0,14.0,SI_intention > II_intention,yes,yes
+Eskenazi_2015,Eskenazi_2015_C03,Eskenazi_2015_S01,SI,dynamic,16,MNI,48.0,-60.0,-26.0,SI_intention > II_intention,yes,yes
+Georgescu_2014,Georgescu_2014_C01,Georgescu_2014_S01,SI,dynamic,21,MNI,60.0,-34.0,24.0,social interactions > nonsocial,yes,yes
+Georgescu_2014,Georgescu_2014_C01,Georgescu_2014_S01,SI,dynamic,21,MNI,58.0,-58.0,4.0,social interactions > nonsocial,yes,yes
+Georgescu_2014,Georgescu_2014_C01,Georgescu_2014_S01,SI,dynamic,21,MNI,56.0,-44.0,6.0,social interactions > nonsocial,yes,yes
+Georgescu_2014,Georgescu_2014_C01,Georgescu_2014_S01,SI,dynamic,21,MNI,-52.0,-64.0,10.0,social interactions > nonsocial,yes,yes
+Georgescu_2014,Georgescu_2014_C01,Georgescu_2014_S01,SI,dynamic,21,MNI,-58.0,-42.0,18.0,social interactions > nonsocial,yes,yes
+Georgescu_2014,Georgescu_2014_C01,Georgescu_2014_S01,SI,dynamic,21,MNI,56.0,22.0,22.0,social interactions > nonsocial,yes,yes
+Georgescu_2014,Georgescu_2014_C01,Georgescu_2014_S01,SI,dynamic,21,MNI,46.0,26.0,-6.0,social interactions > nonsocial,yes,yes
+Georgescu_2014,Georgescu_2014_C01,Georgescu_2014_S01,SI,dynamic,21,MNI,52.0,18.0,14.0,social interactions > nonsocial,yes,yes
+Georgescu_2014,Georgescu_2014_C01,Georgescu_2014_S01,SI,dynamic,21,MNI,44.0,-46.0,-18.0,social interactions > nonsocial,yes,yes
+Georgescu_2014,Georgescu_2014_C01,Georgescu_2014_S01,SI,dynamic,21,MNI,-42.0,-48.0,-20.0,social interactions > nonsocial,yes,yes
+Georgescu_2014,Georgescu_2014_C01,Georgescu_2014_S01,SI,dynamic,21,MNI,-56.0,26.0,4.0,social interactions > nonsocial,yes,yes
+Georgescu_2014,Georgescu_2014_C01,Georgescu_2014_S01,SI,dynamic,21,MNI,-44.0,32.0,-4.0,social interactions > nonsocial,yes,yes
+Georgescu_2014,Georgescu_2014_C01,Georgescu_2014_S01,SI,dynamic,21,MNI,-32.0,22.0,-2.0,social interactions > nonsocial,yes,yes
+Georgescu_2014,Georgescu_2014_C01,Georgescu_2014_S01,SI,dynamic,21,MNI,6.0,28.0,44.0,social interactions > nonsocial,yes,yes
+Georgescu_2014,Georgescu_2014_C01,Georgescu_2014_S01,SI,dynamic,21,MNI,4.0,36.0,32.0,social interactions > nonsocial,yes,yes
+Georgescu_2014,Georgescu_2014_C01,Georgescu_2014_S01,SI,dynamic,21,MNI,8.0,14.0,56.0,social interactions > nonsocial,yes,yes
+Georgescu_2014,Georgescu_2014_C01,Georgescu_2014_S01,SI,dynamic,21,MNI,40.0,-48.0,62.0,social interactions > nonsocial,yes,yes
+Georgescu_2014,Georgescu_2014_C01,Georgescu_2014_S01,SI,dynamic,21,MNI,44.0,-52.0,46.0,social interactions > nonsocial,yes,yes
+Georgescu_2014,Georgescu_2014_C01,Georgescu_2014_S01,SI,dynamic,21,MNI,2.0,-26.0,30.0,social interactions > nonsocial,yes,yes
+Georgescu_2014,Georgescu_2014_C01,Georgescu_2014_S01,SI,dynamic,21,MNI,-8.0,-6.0,-2.0,social interactions > nonsocial,yes,yes
+Iacoboni_2004,Iacoboni_2004_C01,Iacoboni_2004_S01,SI,dynamic,13,MNI,-1.0501710960208954,58.36783411425476,20.044670053414805,social interactions > individual actions,yes,yes
+Iacoboni_2004,Iacoboni_2004_C01,Iacoboni_2004_S01,SI,dynamic,13,MNI,-65.12822784569451,-16.31854855625931,-4.1814702818764875,social interactions > individual actions,yes,yes
+Iacoboni_2004,Iacoboni_2004_C01,Iacoboni_2004_S01,SI,dynamic,13,MNI,-49.84631058715383,-70.01479664694102,15.758926850560552,social interactions > individual actions,yes,yes
+Iacoboni_2004,Iacoboni_2004_C01,Iacoboni_2004_S01,SI,dynamic,13,MNI,-2.526047548279037,-90.76880690851165,45.95107903341959,social interactions > individual actions,yes,yes
+Iacoboni_2004,Iacoboni_2004_C01,Iacoboni_2004_S01,SI,dynamic,13,MNI,-20.107901733478347,-76.12106205698394,-10.83537944179768,social interactions > individual actions,yes,yes
+Iacoboni_2004,Iacoboni_2004_C01,Iacoboni_2004_S01,SI,dynamic,13,MNI,10.131823258801221,13.046325350702858,66.09463427463085,social interactions > individual actions,yes,yes
+Iacoboni_2004,Iacoboni_2004_C01,Iacoboni_2004_S01,SI,dynamic,13,MNI,52.677597466773754,11.246517809955092,38.9920626818151,social interactions > individual actions,yes,yes
+Iacoboni_2004,Iacoboni_2004_C01,Iacoboni_2004_S01,SI,dynamic,13,MNI,60.83266316949613,24.789736823285843,-6.845393821519912,social interactions > individual actions,yes,yes
+Iacoboni_2004,Iacoboni_2004_C01,Iacoboni_2004_S01,SI,dynamic,13,MNI,67.2718423485664,-10.036824981447703,-17.38109817953091,social interactions > individual actions,yes,yes
+Iacoboni_2004,Iacoboni_2004_C01,Iacoboni_2004_S01,SI,dynamic,13,MNI,56.746939184102395,-34.79331475713054,-6.26244697653623,social interactions > individual actions,yes,yes
+Iacoboni_2004,Iacoboni_2004_C01,Iacoboni_2004_S01,SI,dynamic,13,MNI,71.86912297788564,-54.99519105008167,6.410043939214809,social interactions > individual actions,yes,yes
+Iacoboni_2004,Iacoboni_2004_C01,Iacoboni_2004_S01,SI,dynamic,13,MNI,6.028897256826869,-51.10900536100312,62.600423286943354,social interactions > individual actions,yes,yes
+Iacoboni_2004,Iacoboni_2004_C01,Iacoboni_2004_S01,SI,dynamic,13,MNI,5.953535965722182,-58.48140093336853,49.83715839159403,social interactions > individual actions,yes,yes
+Iacoboni_2004,Iacoboni_2004_C01,Iacoboni_2004_S01,SI,dynamic,13,MNI,59.1178691146045,-69.70439299673876,10.02047095067952,social interactions > individual actions,yes,yes
+Iacoboni_2004,Iacoboni_2004_C01,Iacoboni_2004_S01,SI,dynamic,13,MNI,39.6907034071406,-87.19321993984106,-21.745716633899296,social interactions > individual actions,yes,yes
+Iacoboni_2004,Iacoboni_2004_C01,Iacoboni_2004_S01,SI,dynamic,13,MNI,8.102477589926494,-89.10394485319748,38.99817233610372,social interactions > individual actions,yes,yes
+Isik_2017,Isik_2017_C01,Isik_2017_S01,SI,dynamic,14,MNI,54.0,-43.0,18.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,8.0,-80.0,12.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,0.0,-72.0,56.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,8.0,-84.0,48.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,40.0,-68.0,52.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,-36.0,52.0,28.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,8.0,48.0,52.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,4.0,56.0,44.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,56.0,28.0,32.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,-40.0,-76.0,48.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,48.0,8.0,52.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,12.0,-32.0,-12.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,8.0,-80.0,-12.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,8.0,-72.0,32.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,4.0,-68.0,48.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,60.0,-56.0,8.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,40.0,-64.0,44.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,52.0,-56.0,44.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,-32.0,-80.0,40.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,4.0,36.0,60.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,48.0,-72.0,12.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,32.0,-64.0,56.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,12.0,-84.0,48.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,-52.0,-76.0,-4.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,-24.0,-96.0,-16.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,-28.0,-84.0,-20.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,32.0,4.0,68.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,40.0,-4.0,64.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,60.0,-20.0,24.0,social interactions > individual actions,yes,yes
+Leube_2012,Leube_2012_C01,Leube_2012_S01,SI,dynamic,15,MNI,52.0,-24.0,28.0,social interactions > individual actions,yes,yes
+Munin_2025,Munin_2025_C01,Munin_2025_S01,SI,dynamic,15,MNI,-51.0,-69.0,10.0,Facing>Non−facing,yes,yes
+Munin_2025,Munin_2025_C01,Munin_2025_S01,SI,dynamic,15,MNI,-35.0,-65.0,47.0,Facing>Non−facing,yes,yes
+Munin_2025,Munin_2025_C01,Munin_2025_S01,SI,dynamic,15,MNI,50.0,-52.0,10.0,Facing>Non−facing,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,-45.0,-56.0,10.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,-45.0,-64.0,14.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,-60.0,-52.0,-2.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,45.0,-44.0,-18.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,60.0,-64.0,6.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,39.0,-72.0,22.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,51.0,-72.0,14.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,51.0,16.0,-30.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,-42.0,-48.0,-18.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,-57.0,24.0,14.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,-27.0,28.0,-14.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,-45.0,32.0,-10.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,57.0,24.0,10.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,54.0,32.0,-2.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,-51.0,0.0,42.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,0.0,16.0,58.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,-6.0,52.0,38.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,18.0,-64.0,66.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,-30.0,-64.0,66.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,-39.0,-60.0,62.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,9.0,12.0,6.0,social interactions > parallel actions,yes,yes
+Sapey-Triomphe_2017,Sapey-Triomphe_2017_C01,Sapey-Triomphe_2017_S01,SI,dynamic,16,MNI,-6.0,8.0,6.0,social interactions > parallel actions,yes,yes
+Shibata_2013,Shibata_2013_C01,Shibata_2013_S01,SI,dynamic,18,MNI,22.0,-60.0,40.0,social interactions > individual actions,yes,yes
+Shibata_2013,Shibata_2013_C01,Shibata_2013_S01,SI,dynamic,18,MNI,-16.0,-90.0,-6.0,social interactions > individual actions,yes,yes
+Shibata_2013,Shibata_2013_C01,Shibata_2013_S01,SI,dynamic,18,MNI,46.0,-78.0,4.0,social interactions > individual actions,yes,yes
+Shibata_2013,Shibata_2013_C01,Shibata_2013_S01,SI,dynamic,18,MNI,28.0,-78.0,-12.0,social interactions > individual actions,yes,yes
+Shibata_2013,Shibata_2013_C01,Shibata_2013_S01,SI,dynamic,18,MNI,18.0,-90.0,-6.0,social interactions > individual actions,yes,yes
+Stock_2015,Stock_2015_C01,Stock_2015_S01,SI,dynamic,15,MNI,-5.324298309176339,-19.646206397075158,-11.280545339974832,social interactions > nonsocial,yes,yes
+Stock_2015,Stock_2015_C01,Stock_2015_S01,SI,dynamic,15,MNI,-18.02462871721829,-25.039524456009374,2.7000400522797516,social interactions > nonsocial,yes,yes
+Stock_2015,Stock_2015_C01,Stock_2015_S01,SI,dynamic,15,MNI,-42.47416815240417,-75.48454922334997,-0.5950462433749513,social interactions > nonsocial,yes,yes
+Stock_2015,Stock_2015_C01,Stock_2015_S01,SI,dynamic,15,MNI,48.34927018598805,-70.62504611270121,-0.9306278746967172,social interactions > nonsocial,yes,yes
+Stock_2015,Stock_2015_C01,Stock_2015_S01,SI,dynamic,15,MNI,-34.65156445728317,-47.72231213093124,54.97728224172637,social interactions > nonsocial,yes,yes
+Stock_2015,Stock_2015_C01,Stock_2015_S01,SI,dynamic,15,MNI,33.67208689655447,-52.39880820008974,43.43266185079986,social interactions > nonsocial,yes,yes
+Stock_2015,Stock_2015_C01,Stock_2015_S01,SI,dynamic,15,MNI,-27.803333944514257,24.857969092262824,1.9734081229957976,social interactions > nonsocial,yes,yes
+Stock_2015,Stock_2015_C01,Stock_2015_S01,SI,dynamic,15,MNI,33.11049432902139,21.96502781333057,0.4011283783301227,social interactions > nonsocial,yes,yes
+Stock_2015,Stock_2015_C01,Stock_2015_S01,SI,dynamic,15,MNI,-28.382494814523888,-9.61724620776461,51.70966500659472,social interactions > nonsocial,yes,yes
+Stock_2015,Stock_2015_C01,Stock_2015_S01,SI,dynamic,15,MNI,-40.34550101393305,2.4310234773592834,29.647870742663198,social interactions > nonsocial,yes,yes
+Stock_2015,Stock_2015_C01,Stock_2015_S01,SI,dynamic,15,MNI,46.22763313578257,3.12095152348002,30.825983968033608,social interactions > nonsocial,yes,yes
+Stock_2015,Stock_2015_C01,Stock_2015_S01,SI,dynamic,15,MNI,30.414680301344525,-66.13485309103174,31.23962277834475,social interactions > nonsocial,yes,yes
+Tsantani_2024,Tsantani_2024_C01,Tsantani_2024_S01,SI,dynamic,32,MNI,30.0,-40.0,-13.0,Synchronous > asynchronous head movements,yes,yes
+Zillekens_2019,Zillekens_2019_C01,Zillekens_2019_S01,SI,dynamic,27,MNI,22.0,56.0,24.0,social interactions > individual actions,yes,yes
+Zillekens_2019,Zillekens_2019_C01,Zillekens_2019_S01,SI,dynamic,27,MNI,30.0,62.0,8.0,social interactions > individual actions,yes,yes
+Zillekens_2019,Zillekens_2019_C01,Zillekens_2019_S01,SI,dynamic,27,MNI,42.0,46.0,0.0,social interactions > individual actions,yes,yes
