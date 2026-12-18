@@ -1,11 +1,6 @@
-nimare==0.5.5
-numpy<2
-pandas<3
-scipy<2
-nilearn<0.12
-nibabel<6
-openpyxl>=3.1
-matplotlib<4
-PyYAML>=6
-statsmodels<1
-pytest>=8
+nimare==0.22.1
+PyYAML
+numpy
+pandas
+nibabel
+scipy

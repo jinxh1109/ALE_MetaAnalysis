@@ -1,5 +1,5 @@
-input: SI_MNI.csv
-output: results
+input: data/SI/coordinates_all.csv
+output: results/SI_10000
 n_iters: 10000
 n_cores: 4
 seed: 20261203

@@ -62,7 +62,21 @@ def main():
     print(base,flush=True)
     template=get_template('ale_2mm',mask='brain')
     brain=template.get_fdata()>0
-    df=pd.read_csv(src,dtype={'Sample_ID':str})
+    df = pd.read_csv(src, dtype={'Sample_ID': str})
+
+    df = df[
+        (df['Domain'] == 'SI') &
+        (df['Whole_brain'] == 'yes') &
+        (df['Include'] == 'yes')
+    ].copy()
+
+    df = df.rename(columns={
+        'Stimulus': 'condition',
+        'Space': 'space'
+    })
+
+    df = df[['condition', 'Sample_ID', 'N',
+            'x', 'y', 'z', 'space']].copy()
     require(not df.isna().any().any() and set(df.condition)=={'dynamic','static'} and set(df.space)=={'MNI'},'Check missing data, condition and MNI space')
     require(df.Sample_ID.str.strip().eq(df.Sample_ID).all() and df.Sample_ID.str.len().min()>0,'Invalid ID')
     require(np.isfinite(df[['N','x','y','z']]).all().all() and (df.N>=2).all() and (df.N%1==0).all() and df.groupby('Sample_ID').N.nunique().max()==1,'Check N and coordinates')
