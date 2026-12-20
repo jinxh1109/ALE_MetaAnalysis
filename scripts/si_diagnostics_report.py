@@ -8,7 +8,8 @@ mpl.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.backends.backend_pdf import PdfPages
 mpl.rcParams.update({'pdf.fonttype':42,'font.family':'DejaVu Sans'})
-base=Path(__file__).resolve().parent/'results/SI_10000/formal'
+from si_paths import formal
+base=formal()
 out=base/'SI_diagnostics'
 atlas=pd.read_excel(base/'SI_AAL3/SI_AAL3_10000.xlsx',index_col=0)
 groups=['SI_all','SI_dynamic','SI_static']

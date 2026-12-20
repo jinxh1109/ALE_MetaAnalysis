@@ -1,4 +1,4 @@
-"""Run from the repository root: python si_surface_3color.py"""
+"""Run from the repository root: python scripts/si_surface_3color.py"""
 from pathlib import Path
 import csv, json
 import numpy as np
@@ -11,9 +11,8 @@ from matplotlib import pyplot as plt
 from matplotlib.patches import Patch
 from PIL import Image
 
-root=Path(__file__).resolve().parent
-src=root/'results/SI_10000/formal/d5302e43bf19'
-if not (src/'overlap.nii.gz').exists():src=src.parent
+from si_paths import ROOT as root, formal
+src=formal()
 out=src/'SI_surface_3color'
 out.mkdir(exist_ok=True)
 groups=['SI_all','SI_dynamic','SI_static']

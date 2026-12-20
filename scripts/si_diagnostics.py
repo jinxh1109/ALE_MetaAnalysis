@@ -1,4 +1,4 @@
-"""Run python si_diagnostics.py in the repository. NiMARE 0.22.1 only."""
+"""Run python scripts/si_diagnostics.py in the repository. NiMARE 0.22.1 only."""
 from pathlib import Path
 import os,json
 for k in ('OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','OMP_NUM_THREADS'):os.environ[k]='1'
@@ -9,7 +9,8 @@ from nimare.utils import get_template,mm2vox
 from nimare.diagnostics import _count_foci_per_cluster
 from nimare.meta.cbma.ale import ALE
 if nimare.__version__!='0.22.1':raise RuntimeError('Use NiMARE 0.22.1')
-base=Path(__file__).resolve().parent/'results/SI_10000/formal'
+from si_paths import formal
+base=formal()
 out=base/'SI_diagnostics';out.mkdir(exist_ok=True)
 mask=get_template('ale_2mm',mask='brain')
 def fit(ds):

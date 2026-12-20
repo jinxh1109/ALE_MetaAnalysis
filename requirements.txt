@@ -4,3 +4,8 @@ numpy
 pandas
 nibabel
 scipy
+
+openpyxl
+matplotlib
+Pillow
+python-docx

@@ -9,8 +9,8 @@ mpl.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
 import json
-root=Path(__file__).resolve().parent
-src=root/'results/SI_10000/formal/d5302e43bf19'
+from si_paths import ROOT as root, formal
+src=formal()
 out=src/'SI_AAL3';out.mkdir(exist_ok=True)
 a=nib.load(root/'AAL3/AAL3v1.nii')
 lut={int(i.findtext('index')):i.findtext('name') for i in ET.parse(root/'AAL3/AAL3v1.xml').iter('label')}

@@ -1,0 +1,11 @@
+# NiMARE 0.22.1 | ale_2mm | ALE approximate | Monte Carlo cluster-size FWE
+# Mixed -> BP_all only. Test overrides iterations to 32 and workers to 1.
+input: data/BP/BP激活坐标汇总.xlsx
+output: results/BP_10000
+n_iters: 10000
+n_cores: 4
+seed: 20261203
+voxel_threshold: 0.001
+alpha: 0.05
+min_experiments: 17
+include_calvo: false

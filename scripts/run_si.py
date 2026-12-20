@@ -11,7 +11,7 @@ from nimare.dataset import Dataset
 from nimare.meta.cbma.ale import ALE,ALESubtraction
 from nimare.correct import FWECorrector
 
-ROOT=Path(__file__).resolve().parent
+ROOT=Path(__file__).resolve().parents[1]
 def require(test,why):
     if not test: raise ValueError(why)
 

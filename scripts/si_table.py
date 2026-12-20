@@ -1,4 +1,4 @@
-"""Run python si_table.py in the project root. Requires openpyxl and python-docx."""
+"""Run python scripts/si_table.py in the project root. Requires openpyxl and python-docx."""
 import sys
 from pathlib import Path
 from openpyxl import load_workbook
@@ -8,7 +8,8 @@ from docx.oxml.ns import qn
 from docx.shared import Pt,Mm
 from docx.enum.text import WD_ALIGN_PARAGRAPH as Align
 from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT as VA,WD_TABLE_ALIGNMENT as TA
-src=Path(sys.argv[1]) if len(sys.argv)>1 else Path(__file__).resolve().parent/'results/SI_10000/formal/SI_AAL3/SI_AAL3_10000.xlsx'
+from si_paths import formal
+src=Path(sys.argv[1]) if len(sys.argv)>1 else formal()/'SI_AAL3/SI_AAL3_10000.xlsx'
 book=load_workbook(src,data_only=True)
 peaks,over,cover,tests=[list(s.values)[1:] for s in book.worksheets[:4]]
 assert len(peaks)==22 and len(over)==3 and dict(tests)=={'dynamic_gt_static':0,'static_gt_dynamic':0},'Review updated results before making this table'

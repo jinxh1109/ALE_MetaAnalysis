@@ -1,4 +1,5 @@
 """BP coordinate meta-analysis, NiMARE 0.22.1."""
+import yaml
 import argparse, json, hashlib, sys, os
 from pathlib import Path
 for key in ('OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','OMP_NUM_THREADS'):
@@ -91,17 +92,29 @@ def main():
     parser.add_argument('--include-calvo',action='store_true',help='Override Whole_brain=No for Calvo-Merino_2005 after verification')
     args=parser.parse_args()
     require(nimare.__version__=='0.22.1','Use nimare==0.22.1')
-    cfg=dict(input='data/BP/BP激活坐标汇总.xlsx',output='results/BP_10000',n_iters=10000,n_cores=4,seed=20261203,voxel_threshold=.001,alpha=.05,min_experiments=17,include_calvo=args.include_calvo)
+    config_path=ROOT/'config_bp.yaml'
+    cfg=yaml.safe_load(config_path.read_text(encoding='utf-8-sig'))
+    require(set(cfg)==set('input output n_iters n_cores seed voxel_threshold alpha min_experiments include_calvo'.split()),'Check config_bp.yaml keys')
+    for key in ('n_iters','n_cores','min_experiments'):
+        require(type(cfg[key]) is int and cfg[key]>0,key)
+    require(type(cfg['seed']) is int and 0<=cfg['seed']<2**32,'seed')
+    require(type(cfg['include_calvo']) is bool,'include_calvo')
+    for key in ('alpha','voxel_threshold'):
+        require(type(cfg[key]) is float and 0<cfg[key]<1,key)
+    if args.include_calvo: cfg['include_calvo']=True
     src=ROOT/cfg['input']
     test=args.stage=='test'
     if test:cfg.update(n_iters=32,n_cores=1)
+    print('Effective parameters:',config_path,flush=True)
+    print(yaml.safe_dump(cfg,sort_keys=False,allow_unicode=True))
+    print('Fixed: ale_2mm, approximate ALE, Monte Carlo cluster-size FWE, mixed in BP_all only')
     tag=hashlib.sha256(src.read_bytes()+json.dumps(cfg,sort_keys=True).encode()+Path(__file__).read_bytes()).hexdigest()[:12]
     base=ROOT/cfg['output']/('TEST_ONLY' if test else 'formal')/tag
     base.mkdir(parents=True,exist_ok=True)
     print(base,flush=True)
     template=get_template('ale_2mm',mask='brain')
     brain=template.get_fdata()>0
-    df=prepare(src,base,args.include_calvo)
+    df=prepare(src,base,cfg['include_calvo'])
     require(not df.isna().any().any() and set(df.condition)=={'dynamic','static','mixed'} and set(df.space)=={'MNI'},'Check missing data, condition and MNI space')
     require(df.Sample_ID.str.strip().eq(df.Sample_ID).all() and df.Sample_ID.str.len().min()>0,'Invalid ID')
     require(np.isfinite(df[['N','x','y','z']]).all().all() and (df.N>=2).all() and (df.N%1==0).all() and df.groupby('Sample_ID').N.nunique().max()==1,'Check N and coordinates')
@@ -175,4 +188,5 @@ def main():
         pd.DataFrame(rows,columns='id voxels mm3 centroid_x centroid_y centroid_z'.split()).to_csv(base/'overlap.csv',index=False)
     if args.stage in ('contrast','test','all'):analyze(base/'contrast',*sets[3:])
 if __name__=='__main__':main()
+
 
