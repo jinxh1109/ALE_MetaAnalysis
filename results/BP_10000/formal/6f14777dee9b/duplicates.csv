@@ -1,0 +1,7 @@
+Study_ID,Contrast_ID,x,y,z,source_space,condition,Sample_ID,N,Category,Include_ALE,Whole_brain,orig_x,orig_y,orig_z,space
+Gre`zes_2001,C02,-34.0,-74.0,10.0,MNI,dynamic,Gre`zes_2001_S01,10,dynamic,Yes,Yes,-34.0,-74.0,10.0,MNI
+Grosbras_2006,C02,44.0,4.0,36.0,MNI,dynamic,Grosbras_2006_S01,20,dynamic,Yes,Yes,44.0,4.0,36.0,MNI
+Grosbras_2006,C02,-52.0,-28.0,40.0,MNI,dynamic,Grosbras_2006_S01,20,dynamic,Yes,Yes,-52.0,-28.0,40.0,MNI
+Grosbras_2006,C02,-44.0,-52.0,-20.0,MNI,dynamic,Grosbras_2006_S01,20,dynamic,Yes,Yes,-44.0,-52.0,-20.0,MNI
+Grosbras_2006,C02,44.0,-48.0,-20.0,MNI,dynamic,Grosbras_2006_S01,20,dynamic,Yes,Yes,44.0,-48.0,-20.0,MNI
+Grosbras_2006,C02,-12.0,-80.0,-44.0,MNI,dynamic,Grosbras_2006_S01,20,dynamic,Yes,Yes,-12.0,-80.0,-44.0,MNI
