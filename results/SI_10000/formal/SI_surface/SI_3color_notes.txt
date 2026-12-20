@@ -1,0 +1,13 @@
+Figure. Spatial convergence during social interaction perception across stimulus formats.
+(A) All social interactions. (B) Dynamic social interactions. (C) Static social interactions. Warm colors indicate uncorrected voxelwise Z scores within clusters surviving cluster-size FWE correction (cluster-forming p < .001, cluster-level p < .05, 10,000 iterations). (D) Descriptive overlap of the thresholded dynamic and static maps. Cyan and orange denote locations significant only in the dynamic and static maps, respectively. Purple denotes shared voxels. When different voxels along a projection contain the two conditions without any shared voxel, the active sample nearest mid-cortex determines the color (ties favor the pial side). These categories do not indicate significant differences between conditions. Neither direction of the formal ALE subtraction yielded a significant cluster.
+
+Surface rendering and quality control
+Statistics were calculated in 2 mm isotropic MNI volume space. For visualization, eleven evenly spaced locations between the white and pial surfaces of fsaverage5 were sampled using nearest-neighbor interpolation. Panels A–C show the maximum masked Z along each trajectory. Panel D uses voxelwise overlap computed before projection. Orthographic views show inflated surfaces. No spatial smoothing was added to the statistics. Surface extent depends on projection and should not be used to estimate cluster volumes or localize deep structures. See SI_maps.pdf for axial views. The one-voxel overlap component (MNI 52, -60, 4) is retained in the volumetric results but not visible on the surface. The two larger overlap components are visible. In projection_QC.csv, visible_in_render indicates at least one pixel in a projected view, not coverage of an entire cluster or its peak.
+
+本地复现
+使用 jinxh1109/ALE_MetaAnalysis 提交 7373e92 的正式分析结果，目录 results/SI_10000/formal/d5302e43bf19。
+手动将 si_surface_3color.py 放入 E:\ALE_MetaAnalysis，与 run_si.py 同级。保持现有结果目录结构。选中 ale_nimare_0221 后运行 python si_surface_3color.py。
+依赖 numpy scipy nibabel nilearn matplotlib pillow。使用 Nilearn 自带的 fsaverage5。无需重新运行 ALE 或下载 AAL3。
+输出到本次运行目录下 SI_surface_3color 子目录。重跑只更新该目录下的同名图及质控表。SI_maps.pdf 为此前 si_locate.py 生成的补充切片图。
+
+本次右半球3个投影冲突顶点按中层最近有效采样分配，动态1个，静态2个。左半球无冲突。原始显著簇和交集不变。
