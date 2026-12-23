@@ -1,0 +1,7 @@
+group,samples,foci
+FP_dynamic,12,266
+FP_static,65,784
+FP_all,76,1049
+FP_motion,13,171
+contrast_dynamic,11,253
+contrast_static,64,779
