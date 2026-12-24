@@ -16,8 +16,8 @@ root=Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser()
 parser.add_argument('--run',help='Formal run subfolder, or . for the flat archive')
 run=parser.parse_args().run
-base=root/'results/BP_10000/formal'
-paths=[base/run] if run else [base,*base.glob('*/')]
+base=root/'results/BP_10000'
+paths=[base/run] if run else [base]
 found=[p for p in paths if (p/'overlap.nii.gz').is_file() and (p/'BP_all/cluster_labels.nii.gz').is_file()]
 if len(found)!=1: raise SystemExit(f'Use --run to select a completed BP run: {found}')
 src=found[0]
@@ -172,4 +172,5 @@ with open(out/'projection_QC.csv','w',newline='') as stream:
             w.writerow([name,k,int((lab==k).sum()*8),k in s,k in vis])
             if k not in vis:print(name,'not visible',k)
 print('Separate-depth vertices:',mixed,'Output:',out)
+
 

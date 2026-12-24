@@ -49,7 +49,6 @@ def prepare(src,base,override):
     mix=df[df.condition=='mixed']
     print('Mixed (BP_all only):',mix.Sample_ID.nunique(),len(mix),mix.Sample_ID.unique())
     require(not set(mix.Sample_ID)&set(df[df.condition!='mixed'].Sample_ID),'Review mixed IDs')
-    df.to_csv(base/'input_mni.csv',index=False)
     return df
 def require(test,why):
     if not test: raise ValueError(why)
@@ -64,6 +63,16 @@ def payload(df):
         coords['space']='MNI'
         data[sid]={'contrasts':{'1':{'coords':coords,'metadata':{'sample_sizes':[int(t.N.iloc[0])]}}}}
     return data
+
+def same_input(old,new):
+    if old.keys()!=new.keys():return False
+    for sid in new:
+        a,b=[obj[sid]['contrasts']['1'] for obj in (old,new)]
+        if a['metadata']!=b['metadata'] or a['coords']['space']!=b['coords']['space']:return False
+        for axis in 'xyz':
+            x,y=a['coords'][axis],b['coords'][axis]
+            if len(x)!=len(y) or not np.allclose(x,y,rtol=0,atol=1e-10):return False
+    return True
 
 def save(path,data):
     nib.save(nib.Nifti1Image(data,template.affine),path)
@@ -88,7 +97,7 @@ def summarize(path,mask,stat,z,p=None):
 def main():
     global template
     parser=argparse.ArgumentParser()
-    parser.add_argument('stage',choices=['check','test','main','overlap','contrast','all'],nargs='?',default='check')
+    parser.add_argument('stage',choices=['check','migrate','test','main','overlap','contrast','all'],nargs='?',default='check')
     parser.add_argument('--include-calvo',action='store_true',help='Override Whole_brain=No for Calvo-Merino_2005 after verification')
     args=parser.parse_args()
     require(nimare.__version__=='0.22.1','Use nimare==0.22.1')
@@ -108,13 +117,15 @@ def main():
     print('Effective parameters:',config_path,flush=True)
     print(yaml.safe_dump(cfg,sort_keys=False,allow_unicode=True))
     print('Fixed: ale_2mm, approximate ALE, Monte Carlo cluster-size FWE, mixed in BP_all only')
-    tag=hashlib.sha256(src.read_bytes()+json.dumps(cfg,sort_keys=True).encode()+Path(__file__).read_bytes()).hexdigest()[:12]
-    base=ROOT/cfg['output']/('TEST_ONLY' if test else 'formal')/tag
-    base.mkdir(parents=True,exist_ok=True)
-    print(base,flush=True)
+    suffix='_with_Calvo' if cfg.get('include_calvo') else ''
+    prepared=src.parent/('prepared'+suffix)
+    prepared.mkdir(parents=True,exist_ok=True)
+    base=ROOT/cfg['output']
+    base=base.with_name(('BP_test' if test else base.name)+suffix)
+    print('Prepared:',prepared,flush=True)
     template=get_template('ale_2mm',mask='brain')
     brain=template.get_fdata()>0
-    df=prepare(src,base,cfg['include_calvo'])
+    df=prepare(src,prepared,cfg['include_calvo'])
     require(not df.isna().any().any() and set(df.condition)=={'dynamic','static','mixed'} and set(df.space)=={'MNI'},'Check missing data, condition and MNI space')
     require(df.Sample_ID.str.strip().eq(df.Sample_ID).all() and df.Sample_ID.str.len().min()>0,'Invalid ID')
     require(np.isfinite(df[['N','x','y','z']]).all().all() and (df.N>=2).all() and (df.N%1==0).all() and df.groupby('Sample_ID').N.nunique().max()==1,'Check N and coordinates')
@@ -122,7 +133,7 @@ def main():
     ijk=np.rint(nib.affines.apply_affine(np.linalg.inv(template.affine),df[['x','y','z']].values)).astype(int)
     require(((ijk>=0)&(ijk<np.array(template.shape))).all(),'Coordinates outside image grid')
     outside=df.loc[~brain[tuple(ijk.T)]]
-    outside.to_csv(base/'outside_mask.csv',index=False)
+    outside.to_csv(prepared/'outside_mask.csv',index=False)
     print('Outside mask (retained as input):',len(outside))
     D,S=[df[df.condition==c] for c in ['dynamic','static']]
     shared=sorted(set(D.Sample_ID)&set(S.Sample_ID))
@@ -130,10 +141,57 @@ def main():
     sets=[D,S,df.drop_duplicates(['Sample_ID','x','y','z']),D,S]
     names=['BP_dynamic','BP_static','BP_all','contrast_dynamic','contrast_static']
     counts=pd.DataFrame([[g,t.Sample_ID.nunique(),len(t)] for g,t in zip(names,sets)],columns=['group','samples','foci'])
-    counts.to_csv(base/'counts.csv',index=False)
+    counts.to_csv(prepared/'counts.csv',index=False)
     print(counts.to_string(index=False),'shared',shared,flush=True)
-    write(base/'audit.json',dict(policy='mixed in BP_all only',config=cfg,shared=shared,nimare=nimare.__version__,python=sys.version,sha256=hashlib.sha256(src.read_bytes()).hexdigest(),samples={g:sorted(t.Sample_ID.unique()) for g,t in zip(names,sets)}))
+    audit=dict(policy='mixed in BP_all only',config=cfg,shared=shared,nimare=nimare.__version__,python=sys.version,sha256=hashlib.sha256(src.read_bytes()).hexdigest(),samples={g:sorted(t.Sample_ID.unique()) for g,t in zip(names,sets)})
+    df.to_csv(prepared/'BP_master_MNI.csv',index=False)
+    for name,t in zip(names,sets):
+        t.to_csv(prepared/(name+'_input.csv'),index=False)
+    if 'mixed' in set(df.condition):
+        df[df.condition=='mixed'].to_csv(prepared/'BP_mixed_input.csv',index=False)
+    write(prepared/'preparation.json',{k:audit[k] for k in ['policy','samples','shared','sha256']})
     if args.stage=='check':return
+    from datetime import datetime
+    import shutil
+    print('Results:',base,flush=True)
+    audit['script_sha256']=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+    managed=['audit.json','contrast','overlap.csv','overlap.nii.gz',*names[:3]]
+    existing=[base/n for n in managed if (base/n).exists()]
+    if args.stage=='migrate':
+        require(not existing,'Flat results already exist. No files changed in results.')
+        old=ROOT/cfg['output']/'formal'
+        matches=[]
+        for p in [old,*old.glob('*/')]:
+            if not all((p/n).exists() for n in managed):continue
+            previous=json.loads((p/'audit.json').read_text(encoding='utf-8-sig'))
+            if any(previous.get(k)!=audit[k] for k in ['config','samples','nimare','shared']):continue
+            if previous.get('sha256')!=audit['sha256']:
+                if not all((p/n/'dataset.json').exists() and same_input(json.loads((p/n/'dataset.json').read_text(encoding='utf-8-sig')),payload(t)) for n,t in zip(names[:3],sets)):continue
+            if all((p/n/'clusters.csv').exists() for n in names[:3]) and all((p/'contrast'/direction/'clusters.csv').exists() for direction in ['dynamic_gt_static','static_gt_dynamic']):matches.append(p)
+        require(len(matches)==1,f'Expected one matching run, found {matches}. Original results preserved.')
+        p=matches[0]
+        base.mkdir(parents=True,exist_ok=True)
+        for n in managed:
+            if n=='audit.json':continue
+            if (p/n).is_dir():shutil.copytree(p/n,base/n)
+            else:shutil.copy2(p/n,base/n)
+        shutil.copy2(p/'audit.json',base/'source_audit.json')
+        write(base/'audit.json',audit)
+        print('Copied statistics from',p,'Original results retained.')
+        return
+    if existing:
+        a=base/'audit.json'
+        if not a.exists() or json.loads(a.read_text(encoding='utf-8-sig'))!=audit:
+            require(args.stage in ('main','all','test'),'Run all first: inputs or configuration changed')
+            dest=base.parent/'archive'/(base.name+'_'+datetime.now().strftime('%Y%m%d_%H%M%S_%f'))
+            dest.mkdir(parents=True)
+            for item in list(base.iterdir()):
+                if item.name in managed or item.name.startswith('BP_') or item.name=='source_audit.json':
+                    item.rename(dest/item.name)
+            print('Archived previous run:',dest)
+    base.mkdir(parents=True,exist_ok=True)
+    write(base/'audit.json',audit)
+
 
     kw=dict(n_iters=cfg['n_iters'],n_cores=cfg['n_cores'])
     v=cfg['voxel_threshold']
@@ -188,5 +246,6 @@ def main():
         pd.DataFrame(rows,columns='id voxels mm3 centroid_x centroid_y centroid_z'.split()).to_csv(base/'overlap.csv',index=False)
     if args.stage in ('contrast','test','all'):analyze(base/'contrast',*sets[3:])
 if __name__=='__main__':main()
+
 
 

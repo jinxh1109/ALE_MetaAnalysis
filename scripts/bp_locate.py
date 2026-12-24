@@ -11,11 +11,7 @@ from matplotlib.patches import Patch
 import json
 root=Path(__file__).resolve().parent
 if root.name=='scripts': root=root.parent
-src=root/'results/BP_10000/formal'
-if not (src/'overlap.csv').exists():
- runs=[p.parent for p in src.glob('*/overlap.csv') if (p.parent/'contrast/DONE').exists()]
- if len(runs)!=1: raise ValueError('Select one completed formal directory in src')
- src=runs[0]
+src=root/'results/BP_10000'
 out=src/'BP_AAL3';out.mkdir(exist_ok=True)
 a=nib.load(root/'AAL3/AAL3v1.nii')
 lut={int(i.findtext('index')):i.findtext('name') for i in ET.parse(root/'AAL3/AAL3v1.xml').iter('label')}
@@ -115,3 +111,4 @@ fig.colorbar(mpl.cm.ScalarMappable(mpl.colors.Normalize(3,10),cm),cax=fig.add_ax
 fig.legend(handles=[Patch(color=c,label=l) for c,l in zip(colors,['Dynamic only','Static only','Overlap'])],loc='lower right',bbox_to_anchor=(.987,.038),ncol=3,frameon=False,fontsize=7,handlelength=1,columnspacing=1)
 fig.savefig(out/'BP_maps.pdf',dpi=450)
 fig.savefig(out/'BP_maps.png',dpi=450)
+

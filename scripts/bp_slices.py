@@ -6,8 +6,8 @@ import matplotlib as mpl
 mpl.use('Agg')
 import matplotlib.pyplot as plt
 from scipy.ndimage import map_coordinates
-main=Path(__file__).resolve().parents[1]/'results/BP_10000/formal'
-base=next(p for p in [main/'6f14777dee9b',main] if (p/'BP_all/ale_z.nii.gz').exists())
+main=Path(__file__).resolve().parents[1]/'results/BP_10000'
+base=next(p for p in [main] if (p/'BP_all/ale_z.nii.gz').exists())
 out=base/'BP_slices';out.mkdir(exist_ok=True)
 bg=load_mni152_template()
 mpl.rcParams.update({'pdf.fonttype':42,'font.family':'DejaVu Sans'})
@@ -61,3 +61,4 @@ fig.text(.285,.055,'Z',weight='bold',ha='right',color=ink,fontsize=12)
 fig.text(.5,.009,'MNI coordinates (mm)     •     Cluster-level FWE p < 0.05     •     10,000 permutations',ha='center',color='#486075',fontsize=10)
 pd.DataFrame(rows,columns='ID Label slice_x slice_y slice_z Z peak_x peak_y peak_z'.split()).to_csv(out/'BP_slice_labels.csv',index=False)
 for ext in ['png','pdf']:fig.savefig(out/('BP_slices.'+ext),dpi=450)
+

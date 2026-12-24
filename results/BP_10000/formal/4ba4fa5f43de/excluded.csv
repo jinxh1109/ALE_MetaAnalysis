@@ -1,8 +1,0 @@
-Study_ID,Contrast_ID,x,y,z,Coordinate_space,condition,Sample_ID,N_total,Category,Include_ALE,Whole_brain
-Calvo-Merino_2005,C01,-27,-6,72,MNI,dynamic,Calvo-Merino_2005_S01,29,dynamic,Yes,No
-Calvo-Merino_2005,C01,30,-6,69,MNI,dynamic,Calvo-Merino_2005_S01,29,dynamic,Yes,No
-Calvo-Merino_2005,C01,24,-69,63,MNI,dynamic,Calvo-Merino_2005_S01,29,dynamic,Yes,No
-Calvo-Merino_2005,C01,-33,-45,54,MNI,dynamic,Calvo-Merino_2005_S01,29,dynamic,Yes,No
-Calvo-Merino_2005,C01,33,-42,48,MNI,dynamic,Calvo-Merino_2005_S01,29,dynamic,Yes,No
-Calvo-Merino_2005,C01,-54,0,45,MNI,dynamic,Calvo-Merino_2005_S01,29,dynamic,Yes,No
-Calvo-Merino_2005,C01,-39,-66,36,MNI,dynamic,Calvo-Merino_2005_S01,29,dynamic,Yes,No

@@ -10,11 +10,11 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH as Align
 from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT as VA,WD_TABLE_ALIGNMENT as TA
 import csv,math
 root=Path(__file__).resolve().parents[1]
-base=root/'results/BP_10000/formal'
+base=root/'results/BP_10000'
 if len(sys.argv)>1:
  src=Path(sys.argv[1])
 else:
- options=[p/'BP_AAL3/BP_AAL3_10000.xlsx' for p in [base,*base.glob('*/')]]
+ options=[p/'BP_AAL3/BP_AAL3_10000.xlsx' for p in [base]]
  files=[p for p in options if p.exists()]
  if len(files)!=1:raise SystemExit('Run bp_locate.py first or specify the path to one BP_AAL3_10000.xlsx')
  src=files[0]
@@ -86,3 +86,4 @@ run(p,'Analyses used 10,000 iterations, a cluster-forming threshold of p < .001 
 doc.save(src.parent/'BP_Table2_10000.docx')
 
 print(src.parent/'BP_Table2_10000.docx')
+

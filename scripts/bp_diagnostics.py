@@ -10,9 +10,9 @@ from nimare.diagnostics import _count_foci_per_cluster
 from nimare.meta.cbma.ale import ALE
 if nimare.__version__!='0.22.1':raise RuntimeError('Use NiMARE 0.22.1')
 from run_bp import payload
-main=Path(__file__).resolve().parents[1]/'results/BP_10000/formal'
-base=next(p for p in [main/'6f14777dee9b',main] if (p/'BP_all/clusters.csv').exists())
-data=pd.read_csv(main/'6f14777dee9b/input_mni.csv',float_precision='round_trip')
+main=Path(__file__).resolve().parents[1]/'results/BP_10000'
+base=next(p for p in [main] if (p/'BP_all/clusters.csv').exists())
+data=pd.read_csv(main.parents[1]/'data/BP/prepared/BP_master_MNI.csv',float_precision='round_trip')
 assert len(data)==497 and data.Sample_ID.nunique()==43 and data.groupby('Sample_ID').condition.nunique().max()==1
 assert data[data.condition=='mixed'].Sample_ID.nunique()==2
 out=base/'BP_diagnostics';out.mkdir(exist_ok=True)
@@ -140,3 +140,4 @@ if __name__=="__main__":
     c.fill=PatternFill('solid',fgColor='153D55' if i==1 else ('F0F6F8' if i%2==0 else 'FFFFFF'))
     if (sh==summary and c.column in [9,11,13]) or (sh==raw and c.column==6) or (sh.title.endswith('reduction') and c.column>1):c.number_format='0.00%'
  wb.save(out/'BP_Diagnostics.xlsx')
+
