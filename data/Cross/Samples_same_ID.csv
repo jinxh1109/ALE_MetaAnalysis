@@ -1,0 +1,10 @@
+﻿condition,pair,initial_A,initial_B,kept_A,kept_B,identical_ID,common_paper,excluded_A,excluded_B
+all,SI_BP,36,43,35,42,Atkinson_2023_S01,Atkinson_2023,Atkinson_2023_S01,Atkinson_2023_S01
+all,SI_FP,36,76,36,76,,,,
+all,BP_FP,43,76,41,74,Grosbras_2006_S01; Willems_2010_S01,Grosbras_2006; Peelen_2005; Willems_2010,Grosbras_2006_S01; Willems_2010_S01,Grosbras_2006_S01; Willems_2010_S01
+dynamic,SI_BP,19,22,18,21,Atkinson_2023_S01,Atkinson_2023,Atkinson_2023_S01,Atkinson_2023_S01
+dynamic,SI_FP,19,12,19,12,,,,
+dynamic,BP_FP,22,12,21,11,Grosbras_2006_S01,Grosbras_2006,Grosbras_2006_S01,Grosbras_2006_S01
+static,SI_BP,17,19,17,19,,,,
+static,SI_FP,17,65,17,65,,,,
+static,BP_FP,19,65,18,64,Willems_2010_S01,Peelen_2005; Willems_2010,Willems_2010_S01,Willems_2010_S01

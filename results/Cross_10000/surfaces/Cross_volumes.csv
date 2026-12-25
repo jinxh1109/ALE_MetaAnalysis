@@ -1,0 +1,22 @@
+﻿condition,code,category,voxels,mm3,in_4color
+all,1,SI only,927,7416,True
+all,2,BP only,1431,11448,True
+all,4,FP only,5439,43512,True
+all,3,SI ∩ BP only,598,4784,False
+all,5,SI ∩ FP only,630,5040,False
+all,6,BP ∩ FP only,1536,12288,False
+all,7,SI ∩ BP ∩ FP,755,6040,True
+dynamic,1,SI only,308,2464,True
+dynamic,2,BP only,1457,11656,True
+dynamic,4,FP only,1782,14256,True
+dynamic,3,SI ∩ BP only,182,1456,False
+dynamic,5,SI ∩ FP only,57,456,False
+dynamic,6,BP ∩ FP only,555,4440,False
+dynamic,7,SI ∩ BP ∩ FP,42,336,True
+static,1,SI only,1174,9392,True
+static,2,BP only,1104,8832,True
+static,4,FP only,5785,46280,True
+static,3,SI ∩ BP only,514,4112,False
+static,5,SI ∩ FP only,475,3800,False
+static,6,BP ∩ FP only,508,4064,False
+static,7,SI ∩ BP ∩ FP,64,512,True

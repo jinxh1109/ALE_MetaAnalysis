@@ -1,0 +1,13 @@
+﻿condition,domains,overlap_voxels,overlap_mm3,components,joint_voxels,joint_mm3,joint_components
+all,SI_BP,1353,10824,6,168,1344,4
+all,SI_FP,1385,11080,8,28,224,5
+all,BP_FP,2291,18328,8,312,2496,3
+all,SI_BP_FP,755,6040,6,12,96,3
+dynamic,SI_BP,224,1792,4,0,0,0
+dynamic,SI_FP,99,792,2,0,0,0
+dynamic,BP_FP,597,4776,5,12,96,2
+dynamic,SI_BP_FP,42,336,2,0,0,0
+static,SI_BP,578,4624,2,52,416,2
+static,SI_FP,539,4312,5,22,176,2
+static,BP_FP,572,4576,5,56,448,2
+static,SI_BP_FP,64,512,3,0,0,0
