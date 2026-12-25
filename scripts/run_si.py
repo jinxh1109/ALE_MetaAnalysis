@@ -66,11 +66,10 @@ def main():
     src=ROOT/cfg['input']
     test=args.stage=='test'
     if test:cfg.update(n_iters=32,n_cores=1)
-    suffix='_with_Calvo' if cfg.get('include_calvo') else ''
-    prepared=src.parent/('prepared'+suffix)
+    prepared=src.parent/'prepared'
     prepared.mkdir(parents=True,exist_ok=True)
     base=ROOT/cfg['output']
-    base=base.with_name(('SI_test' if test else base.name)+suffix)
+    base=base.with_name('SI_test' if test else base.name)
     print('Prepared:',prepared,flush=True)
     template=get_template('ale_2mm',mask='brain')
     brain=template.get_fdata()>0
@@ -111,8 +110,6 @@ def main():
     df.to_csv(prepared/'SI_master_MNI.csv',index=False)
     for name,t in zip(names,sets):
         t.to_csv(prepared/(name+'_input.csv'),index=False)
-    if 'mixed' in set(df.condition):
-        df[df.condition=='mixed'].to_csv(prepared/'BP_mixed_input.csv',index=False)
     write(prepared/'preparation.json',{k:audit[k] for k in ['policy','samples','shared','sha256']})
     if args.stage=='check':return
     from datetime import datetime

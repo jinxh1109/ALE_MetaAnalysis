@@ -1,4 +1,5 @@
 """FP coordinate meta-analysis, NiMARE 0.22.1."""
+import yaml
 import argparse, json, hashlib, sys, os
 from pathlib import Path
 for key in ('OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','OMP_NUM_THREADS'):
@@ -111,14 +112,16 @@ def main():
     parser.add_argument('--omit-sato-2025',action='store_true',help='Sensitivity check for possible overlap with Sato 2019')
     args=parser.parse_args()
     require(nimare.__version__=='0.22.1','Use nimare==0.22.1')
-    cfg=dict(input='data/FP/Face_FP.xlsx',output='results/FP_10000',n_iters=10000,n_cores=4,seed=20261203,voxel_threshold=.001,alpha=.05,warn_below=17,omit_sato_2025=args.omit_sato_2025)
+    cfg=yaml.safe_load((ROOT/'config_fp.yaml').read_text(encoding='utf-8-sig'))
+    require(set(cfg)==set('input output n_iters n_cores seed voxel_threshold alpha warn_below'.split()),'Check config_fp.yaml keys')
+    cfg['omit_sato_2025']=args.omit_sato_2025
     src=ROOT/cfg['input']
     test=args.stage=='test'
     if test:cfg.update(n_iters=32,n_cores=1)
     suffix='_without_Sato_2025' if args.omit_sato_2025 else ''
     prepared=src.parent/('prepared'+suffix)
     prepared.mkdir(parents=True,exist_ok=True)
-    cfg['output']='results/'+('FP_test' if test else 'FP_10000')+suffix
+    cfg['output']=('results/FP_test' if test else cfg['output'])+suffix
     base=ROOT/cfg['output']
     print('Prepared data:',prepared,flush=True)
     (prepared/'input_errors.csv').unlink(missing_ok=True)
@@ -143,7 +146,7 @@ def main():
     for g,t in zip(names,sets):
         t.to_csv(prepared/(g+'_input.csv'),index=False)
         if t.Sample_ID.nunique()<cfg['warn_below']:
-            print('NOTE:',g,'below 17 samples, exploratory. Continuing.')
+            print('NOTE:',g,'below',cfg['warn_below'],'samples, exploratory. Continuing.')
     counts=pd.DataFrame([[g,t.Sample_ID.nunique(),len(t)] for g,t in zip(names,sets)],columns=['group','samples','foci'])
     counts.to_csv(prepared/'counts.csv',index=False)
     print(counts.to_string(index=False),'shared',shared,flush=True)

@@ -1,6 +1,9 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
-/data/BM_import/candidate_coordinates.csv
-/data/BM_import/missing_coordinates.csv
-/data/BM_import/_update/
+~$*
+.DS_Store
+Thumbs.db
+/results/*_test/
+/results/*/surfaces/preview_*.png
+/results/*/*/preview.png

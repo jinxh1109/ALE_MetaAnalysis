@@ -1,9 +1,9 @@
-# TEMPLATE ONLY. No run_fp.py yet. Set input after verifying the workbook.
-input: null
+# FP_motion is separate. Small samples trigger a warning only.
+input: data/FP/Face_FP.xlsx
 output: results/FP_10000
 n_iters: 10000
 n_cores: 4
 seed: 20261203
 voxel_threshold: 0.001
 alpha: 0.05
-min_experiments: 17
+warn_below: 17

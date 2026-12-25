@@ -9,3 +9,4 @@ openpyxl
 matplotlib
 Pillow
 python-docx
+nilearn
