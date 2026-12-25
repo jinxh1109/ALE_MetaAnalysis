@@ -1,0 +1,10 @@
+{
+  "n_iters": 10000,
+  "n_cores": 4,
+  "seed": 20261203,
+  "threshold": 0.001,
+  "alpha": 0.005555555555555556,
+  "group1": "SI",
+  "group2": "BP",
+  "inputs": "7b8bdbf6a8bdac65655897f6ee712f8540d73172b06e5b64692420bbbb503e7c"
+}
