@@ -1,0 +1,10 @@
+{
+  "n_iters": 10000,
+  "n_cores": 4,
+  "seed": 20261203,
+  "threshold": 0.001,
+  "alpha": 0.005555555555555556,
+  "group1": "BP",
+  "group2": "FP",
+  "inputs": "7a4bf03d2d6cf107fc1eda8c8593b739d31a43806f6562a229caf06ddd00e7c1"
+}
