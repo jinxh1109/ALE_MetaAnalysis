@@ -1,0 +1,5 @@
+﻿file,voxels_2mm,volume_mm3,orig_x,orig_y,orig_z,int_x,int_y,int_z
+SI_BP_L_posterior_1mm_int.nii,401,3208,-47.606,-71.3965,8.1347,-48.106,-70.8965,8.6347
+SI_BP_R_posterior_1mm_int.nii,625,5000,50.064,-65.4464,6.624,49.564,-64.9464,7.124
+SI_BP_FP_L_posterior_1mm_int.nii,176,1408,-49.5114,-69.0,7.8977,-50.0114,-68.5,8.3977
+SI_BP_FP_R_posterior_1mm_int.nii,271,2168,51.2694,-63.417,5.6974,50.7694,-62.917,6.1974

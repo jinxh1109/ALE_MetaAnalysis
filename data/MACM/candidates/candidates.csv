@@ -1,0 +1,5 @@
+﻿file,source,component,voxels,mm3,centroid_x,centroid_y,centroid_z,y_min,y_max
+SI_BP_L_posterior.nii,all_SI_BP.nii.gz,6,401,3208,-47.61,-71.4,8.13,-82.0,-60.0
+SI_BP_R_posterior.nii,all_SI_BP.nii.gz,2,625,5000,50.06,-65.45,6.62,-80.0,-48.0
+SI_BP_FP_L_posterior.nii,all_SI_BP_FP.nii.gz,6,176,1408,-49.51,-69.0,7.9,-76.0,-60.0
+SI_BP_FP_R_posterior.nii,all_SI_BP_FP.nii.gz,2,271,2168,51.27,-63.42,5.7,-80.0,-48.0
