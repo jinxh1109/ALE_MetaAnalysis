@@ -1,0 +1,8 @@
+﻿analysis,samples,direction,components,voxels,mm3,min_p_FWE_whole_test
+dynamic,51,significant,7,4722,37776,0.0001
+static,100,significant,12,9238,73904,0.0001
+contrast,50 vs 99,dynamic_gt_static,0,0,0,0.0886
+contrast,50 vs 99,static_gt_dynamic,0,0,0,0.0886
+matched,45 vs 45,dynamic_gt_static,0,0,0,0.1251
+matched,45 vs 45,static_gt_dynamic,0,0,0,0.1251
+overlap,,descriptive,8,3522,28176,

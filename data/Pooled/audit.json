@@ -1,0 +1,32 @@
+{
+  "inputs": {
+    "results/SI_10000/SI_dynamic/dataset.json": "917506dcfbee6ae00589cecdf0d5e155ef927f8e8909611ad925e76d666b318a",
+    "results/BP_10000/BP_dynamic/dataset.json": "bd463cec2621d2a1e18742370f832914454a1254839b60eec4b10c7d3585bf89",
+    "results/FP_10000/FP_dynamic/dataset.json": "e97cc199fe53bd34a84ad75aaa3968a1f10d3afe5086a8e7745c549ace338bca",
+    "results/SI_10000/SI_static/dataset.json": "fae7aa5d7e34c0c0d85d7793899600d3073275dd6c96109fa6fb5afbc2b7423f",
+    "results/BP_10000/BP_static/dataset.json": "a9c8800eb03031f8317fde0df23b05765719dd4bfc72f53e5b2e7f3a6d6e0b4f",
+    "results/FP_10000/FP_static/dataset.json": "027cbdbbd5d03e5497bf24da9a553f36223763591202b9b37c2c52c2fe741f8b"
+  },
+  "shared": [
+    "Schultz_2009_S01"
+  ],
+  "multidomain": {
+    "dynamic": {
+      "Atkinson_2023_S01": [
+        "SI",
+        "BP"
+      ],
+      "Grosbras_2006_S01": [
+        "BP",
+        "FP"
+      ]
+    },
+    "static": {
+      "Willems_2010_S01": [
+        "BP",
+        "FP"
+      ]
+    }
+  },
+  "seed": 20261203
+}

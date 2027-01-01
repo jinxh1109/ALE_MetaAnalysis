@@ -1,0 +1,10 @@
+{
+  "n_iters": 10000,
+  "n_cores": 6,
+  "seed": 20261203,
+  "version": "0.22.1",
+  "cdt": 0.001,
+  "alpha": 0.05,
+  "min_p": 0.08859999759498151,
+  "map": "logp_desc-group1MinusGroup2Size_level-cluster_corr-FWE_method-montecarlo"
+}
